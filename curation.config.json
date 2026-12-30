@@ -7,13 +7,15 @@
   "mustWatch": {
     "ldjHighMinMc": 70,
     "ldjHighMinRt": 80,
+    "minAnime": 92,
     "minMc": 88,
     "minRt": 90
   },
   "weights": {
     "leeDongjin": 3,
     "metacritic": 1.5,
-    "rottenTomatoes": 1
+    "rottenTomatoes": 1,
+    "animeCritic": 1.5
   },
   "providers": {
     "nfx": { "label": "넷플릭스", "match": "^netflix" },

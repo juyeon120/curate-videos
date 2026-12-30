@@ -1,0 +1,2281 @@
+{
+  "items": {
+    "tv:889": {
+      "title": "교향시편 유레카 세븐",
+      "orig": "交響詩篇エウレカセブン",
+      "year": 2005,
+      "value": 82,
+      "honors": [
+        {
+          "src": "jmaf",
+          "level": "selection",
+          "year": 2005,
+          "v": 80,
+          "as": "交響詩篇エウレカセブン"
+        },
+        {
+          "src": "taaf",
+          "level": "excellence",
+          "year": 2006,
+          "v": 76,
+          "as": "交響詩篇エウレカセブン"
+        }
+      ]
+    },
+    "tv:890": {
+      "title": "신세기 에반게리온",
+      "orig": "新世紀エヴァンゲリオン",
+      "year": 1995,
+      "value": 97,
+      "honors": [
+        {
+          "src": "ign-alltime",
+          "level": "#8",
+          "year": null,
+          "v": 93,
+          "as": "Neon Genesis Evangelion",
+          "tmdbName": "Neon Genesis Evangelion"
+        },
+        {
+          "src": "jmaf",
+          "level": "excellence",
+          "year": 1997,
+          "v": 90,
+          "as": "新世紀エヴァンゲリオン"
+        },
+        {
+          "src": "kobe",
+          "level": "tv",
+          "year": 1996,
+          "v": 88,
+          "as": "新世紀エヴァンゲリオン"
+        }
+      ]
+    },
+    "tv:1043": {
+      "title": "오란고교 호스트부",
+      "orig": "桜蘭高校ホスト部",
+      "year": 2006,
+      "value": 90,
+      "honors": [
+        {
+          "src": "ign-alltime",
+          "level": "#16",
+          "year": null,
+          "v": 90,
+          "as": "Ouran High School Host Club",
+          "tmdbName": "Ouran High School Host Club"
+        }
+      ]
+    },
+    "tv:1063": {
+      "title": "사무라이 참프루",
+      "orig": "サムライチャンプルー",
+      "year": 2004,
+      "value": 92,
+      "honors": [
+        {
+          "src": "ign-alltime",
+          "level": "#12",
+          "year": null,
+          "v": 90,
+          "as": "Samurai Champloo",
+          "tmdbName": "Samurai Champloo"
+        },
+        {
+          "src": "jmaf",
+          "level": "selection",
+          "year": 2004,
+          "v": 80,
+          "as": "サムライチャンプルー"
+        }
+      ]
+    },
+    "tv:1429": {
+      "title": "진격의 거인",
+      "orig": "進撃の巨人",
+      "year": 2013,
+      "value": 96,
+      "honors": [
+        {
+          "src": "ign-alltime",
+          "level": "#17",
+          "year": null,
+          "v": 90,
+          "as": "Attack on Titan",
+          "tmdbName": "Attack on Titan"
+        },
+        {
+          "src": "kobe",
+          "level": "tv",
+          "year": 2013,
+          "v": 88,
+          "as": "進撃の巨人"
+        },
+        {
+          "src": "taaf",
+          "level": "grand",
+          "year": 2014,
+          "v": 82,
+          "as": "進撃の巨人"
+        },
+        {
+          "src": "paste-2023",
+          "level": "#8",
+          "year": 2023,
+          "v": 82,
+          "as": "Attack on Titan: The Final Season – The Final Chapters",
+          "tmdbName": "Attack on Titan"
+        }
+      ]
+    },
+    "tv:5857": {
+      "title": "마크로스 프론티어",
+      "orig": "マクロスF",
+      "year": 2008,
+      "value": 76,
+      "honors": [
+        {
+          "src": "taaf",
+          "level": "excellence",
+          "year": 2009,
+          "v": 76,
+          "as": "マクロスF"
+        }
+      ]
+    },
+    "tv:12144": {
+      "title": "아베노바시 마법☆상점가",
+      "orig": "アベノ橋魔法☆商店街",
+      "year": 2002,
+      "value": 90,
+      "honors": [
+        {
+          "src": "jmaf",
+          "level": "excellence",
+          "year": 2002,
+          "v": 90,
+          "as": "アベノ橋魔法☆商店街"
+        }
+      ]
+    },
+    "tv:12971": {
+      "title": "드래곤볼 Z",
+      "orig": "ドラゴンボールゼット",
+      "year": 1989,
+      "value": 90,
+      "honors": [
+        {
+          "src": "ign-alltime",
+          "level": "#23",
+          "year": null,
+          "v": 90,
+          "as": "Dragon Ball Z",
+          "tmdbName": "Dragon Ball Z"
+        }
+      ]
+    },
+    "tv:20111": {
+      "title": "기동전사 건담 SEED",
+      "orig": "機動戦士ガンダムSEED",
+      "year": 2002,
+      "value": 90,
+      "honors": [
+        {
+          "src": "kobe",
+          "level": "tv",
+          "year": 2003,
+          "v": 88,
+          "as": "機動戦士ガンダムSEED"
+        },
+        {
+          "src": "taaf",
+          "level": "grand",
+          "year": 2004,
+          "v": 82,
+          "as": "機動戦士ガンダムSEED"
+        }
+      ]
+    },
+    "tv:21729": {
+      "title": "천원돌파 그렌라간",
+      "orig": "天元突破グレンラガン",
+      "year": 2007,
+      "value": 92,
+      "honors": [
+        {
+          "src": "jmaf",
+          "level": "excellence",
+          "year": 2007,
+          "v": 90,
+          "as": "天元突破グレンラガン"
+        },
+        {
+          "src": "taaf",
+          "level": "excellence",
+          "year": 2008,
+          "v": 76,
+          "as": "天元突破グレンラガン"
+        }
+      ]
+    },
+    "tv:26867": {
+      "title": "충사",
+      "orig": "蟲師",
+      "year": 2005,
+      "value": 82,
+      "honors": [
+        {
+          "src": "jmaf",
+          "level": "selection",
+          "year": 2006,
+          "v": 80,
+          "as": "蟲師"
+        },
+        {
+          "src": "taaf",
+          "level": "excellence",
+          "year": 2006,
+          "v": 76,
+          "as": "蟲師"
+        }
+      ]
+    },
+    "tv:30981": {
+      "title": "몬스터",
+      "orig": "MONSTER",
+      "year": 2004,
+      "value": 93,
+      "honors": [
+        {
+          "src": "ign-alltime",
+          "level": "#4",
+          "year": null,
+          "v": 93,
+          "as": "Monster",
+          "tmdbName": "Monster"
+        }
+      ]
+    },
+    "tv:30991": {
+      "title": "카우보이 비밥",
+      "orig": "カウボーイビバップ",
+      "year": 1998,
+      "value": 95,
+      "honors": [
+        {
+          "src": "ign-alltime",
+          "level": "#2",
+          "year": null,
+          "v": 93,
+          "as": "Cowboy Bebop",
+          "tmdbName": "Cowboy Bebop"
+        },
+        {
+          "src": "kobe",
+          "level": "tv",
+          "year": 1998,
+          "v": 88,
+          "as": "カウボーイビバップ"
+        }
+      ]
+    },
+    "tv:31724": {
+      "title": "코드 기아스: 반역의 를르슈",
+      "orig": "コードギアス 反逆のルルーシュ",
+      "year": 2006,
+      "value": 96,
+      "honors": [
+        {
+          "src": "ign-alltime",
+          "level": "#13",
+          "year": null,
+          "v": 90,
+          "as": "Code Geass: Lelouch of the Rebellion",
+          "tmdbName": "Code Geass: Lelouch of the Rebellion"
+        },
+        {
+          "src": "kobe",
+          "level": "tv",
+          "year": 2007,
+          "v": 88,
+          "as": "コードギアス 反逆のルルーシュ"
+        },
+        {
+          "src": "jmaf",
+          "level": "selection",
+          "year": 2007,
+          "v": 80,
+          "as": "コードギアス 反逆のルルーシュ"
+        },
+        {
+          "src": "taaf",
+          "level": "excellence",
+          "year": 2007,
+          "v": 76,
+          "as": "コードギアス 反逆のルルーシュ"
+        }
+      ]
+    },
+    "tv:31911": {
+      "title": "강철의 연금술사 BROTHERHOOD",
+      "orig": "鋼の錬金術師 FULLMETAL ALCHEMIST",
+      "year": 2009,
+      "value": 93,
+      "honors": [
+        {
+          "src": "ign-alltime",
+          "level": "#1",
+          "year": null,
+          "v": 93,
+          "as": "Fullmetal Alchemist: Brotherhood",
+          "tmdbName": "Fullmetal Alchemist: Brotherhood"
+        }
+      ]
+    },
+    "tv:35423": {
+      "title": "아라카와 언더 더 브리지",
+      "orig": "荒川アンダー ザ ブリッジ",
+      "year": 2010,
+      "value": 80,
+      "honors": [
+        {
+          "src": "jmaf",
+          "level": "selection",
+          "year": 2010,
+          "v": 80,
+          "as": "荒川アンダー ザ ブリッジ"
+        }
+      ]
+    },
+    "tv:35610": {
+      "title": "이누야샤",
+      "orig": "犬夜叉",
+      "year": 2000,
+      "value": 76,
+      "honors": [
+        {
+          "src": "taaf",
+          "level": "excellence",
+          "year": 2003,
+          "v": 76,
+          "as": "犬夜叉"
+        }
+      ]
+    },
+    "tv:35868": {
+      "title": "BLACK JACK",
+      "orig": "ブラック・ジャック",
+      "year": 2004,
+      "value": 76,
+      "honors": [
+        {
+          "src": "taaf",
+          "level": "excellence",
+          "year": 2006,
+          "v": 76,
+          "as": "ブラック・ジャック"
+        }
+      ]
+    },
+    "tv:37155": {
+      "title": "묘지의 키타로",
+      "orig": "墓場鬼太郎",
+      "year": 2008,
+      "value": 80,
+      "honors": [
+        {
+          "src": "jmaf",
+          "level": "selection",
+          "year": 2008,
+          "v": 80,
+          "as": "墓場鬼太郎"
+        }
+      ]
+    },
+    "tv:37305": {
+      "title": "소울이터",
+      "orig": "ソウルイーター",
+      "year": 2008,
+      "value": 80,
+      "honors": [
+        {
+          "src": "jmaf",
+          "level": "selection",
+          "year": 2008,
+          "v": 80,
+          "as": "ソウルイーター"
+        }
+      ]
+    },
+    "tv:37854": {
+      "title": "원피스",
+      "orig": "ワンピース",
+      "year": 1999,
+      "value": 93,
+      "honors": [
+        {
+          "src": "ign-alltime",
+          "level": "#3",
+          "year": null,
+          "v": 93,
+          "as": "One Piece",
+          "tmdbName": "One Piece"
+        }
+      ]
+    },
+    "tv:37866": {
+      "title": "도쿄 매그니튜드 8.0",
+      "orig": "東京マグニチュード8.0",
+      "year": 2009,
+      "value": 90,
+      "honors": [
+        {
+          "src": "jmaf",
+          "level": "excellence",
+          "year": 2009,
+          "v": 90,
+          "as": "東京マグニチュード8.0"
+        }
+      ]
+    },
+    "tv:39218": {
+      "title": "마법소녀 마도카☆마기카",
+      "orig": "魔法少女まどか☆マギカ",
+      "year": 2011,
+      "value": 97,
+      "honors": [
+        {
+          "src": "jmaf",
+          "level": "grand",
+          "year": 2011,
+          "v": 95,
+          "as": "魔法少女まどか☆マギカ"
+        },
+        {
+          "src": "kobe",
+          "level": "tv",
+          "year": 2011,
+          "v": 88,
+          "as": "魔法少女まどか☆マギカ"
+        },
+        {
+          "src": "taaf",
+          "level": "excellence",
+          "year": 2012,
+          "v": 76,
+          "as": "魔法少女まどか☆マギカ"
+        }
+      ]
+    },
+    "tv:39434": {
+      "title": "그날 본 꽃의 이름을 우리는 아직 모른다",
+      "orig": "あの日見た花の名前を僕達はまだ知らない。",
+      "year": 2011,
+      "value": 80,
+      "honors": [
+        {
+          "src": "jmaf",
+          "level": "selection",
+          "year": 2011,
+          "v": 80,
+          "as": "あの日見た花の名前を僕達はまだ知らない。"
+        }
+      ]
+    },
+    "tv:39657": {
+      "title": "돌아가는 펭귄드럼",
+      "orig": "輪るピングドラム",
+      "year": 2011,
+      "value": 80,
+      "honors": [
+        {
+          "src": "jmaf",
+          "level": "selection",
+          "year": 2011,
+          "v": 80,
+          "as": "輪るピングドラム"
+        }
+      ]
+    },
+    "tv:39659": {
+      "title": "타이거 앤 버니",
+      "orig": "TIGER & BUNNY",
+      "year": 2011,
+      "value": 82,
+      "honors": [
+        {
+          "src": "jmaf",
+          "level": "selection",
+          "year": 2011,
+          "v": 80,
+          "as": "TIGER & BUNNY"
+        },
+        {
+          "src": "taaf",
+          "level": "excellence",
+          "year": 2012,
+          "v": 76,
+          "as": "TIGER & BUNNY"
+        }
+      ]
+    },
+    "tv:42509": {
+      "title": "슈타인즈 게이트",
+      "orig": "Steins;Gate",
+      "year": 2011,
+      "value": 80,
+      "honors": [
+        {
+          "src": "jmaf",
+          "level": "selection",
+          "year": 2011,
+          "v": 80,
+          "as": "STEINS;GATE"
+        }
+      ]
+    },
+    "tv:42557": {
+      "title": "언덕길의 아폴론",
+      "orig": "坂道のアポロン",
+      "year": 2012,
+      "value": 80,
+      "honors": [
+        {
+          "src": "jmaf",
+          "level": "selection",
+          "year": 2012,
+          "v": 80,
+          "as": "坂道のアポロン"
+        }
+      ]
+    },
+    "tv:43228": {
+      "title": "기동아 부탁해",
+      "orig": "花田少年史",
+      "year": 2002,
+      "value": 76,
+      "honors": [
+        {
+          "src": "taaf",
+          "level": "excellence",
+          "year": 2003,
+          "v": 76,
+          "as": "花田少年史"
+        }
+      ]
+    },
+    "tv:45247": {
+      "title": "치하야후루",
+      "orig": "ちはやふる",
+      "year": 2011,
+      "value": 90,
+      "honors": [
+        {
+          "src": "paste-2020s",
+          "level": "#4",
+          "year": null,
+          "v": 90,
+          "as": "Chihayafuru",
+          "tmdbName": "Chihayafuru"
+        }
+      ]
+    },
+    "tv:45782": {
+      "title": "소드 아트 온라인",
+      "orig": "ソードアート・オンライン",
+      "year": 2012,
+      "value": 76,
+      "honors": [
+        {
+          "src": "taaf",
+          "level": "excellence",
+          "year": 2013,
+          "v": 76,
+          "as": "ソードアート・オンライン"
+        }
+      ]
+    },
+    "tv:45783": {
+      "title": "쿠로코의 농구",
+      "orig": "黒子のバスケ",
+      "year": 2012,
+      "value": 76,
+      "honors": [
+        {
+          "src": "taaf",
+          "level": "excellence",
+          "year": 2013,
+          "v": 76,
+          "as": "黒子のバスケ"
+        }
+      ]
+    },
+    "tv:45790": {
+      "title": "죠죠의 기묘한 모험",
+      "orig": "ジョジョの奇妙な冒険",
+      "year": 2012,
+      "value": 94,
+      "honors": [
+        {
+          "src": "ign-alltime",
+          "level": "#20",
+          "year": null,
+          "v": 90,
+          "as": "JoJo's Bizarre Adventure",
+          "tmdbName": "JoJo's Bizarre Adventure"
+        },
+        {
+          "src": "paste-2020s",
+          "level": "#15",
+          "year": null,
+          "v": 86,
+          "as": "JoJo's Bizarre Adventure Part 6: Stone Ocean",
+          "tmdbName": "JoJo's Bizarre Adventure"
+        },
+        {
+          "src": "paste-2022",
+          "level": "#8",
+          "year": 2022,
+          "v": 82,
+          "as": "JoJo's Bizarre Adventure Part 6: Stone Ocean",
+          "tmdbName": "JoJo's Bizarre Adventure"
+        }
+      ]
+    },
+    "tv:46298": {
+      "title": "헌터x헌터",
+      "orig": "HUNTER×HUNTER",
+      "year": 2011,
+      "value": 93,
+      "honors": [
+        {
+          "src": "ign-alltime",
+          "level": "#7",
+          "year": null,
+          "v": 93,
+          "as": "Hunter x Hunter",
+          "tmdbName": "Hunter x Hunter"
+        }
+      ]
+    },
+    "tv:52891": {
+      "title": "유루유리",
+      "orig": "ゆるゆり",
+      "year": 2011,
+      "value": 88,
+      "honors": [
+        {
+          "src": "kobe",
+          "level": "tv",
+          "year": 2012,
+          "v": 88,
+          "as": "ゆるゆり"
+        }
+      ]
+    },
+    "tv:53721": {
+      "title": "러브 라이브!",
+      "orig": "ラブライブ! School idol project",
+      "year": 2013,
+      "value": 88,
+      "honors": [
+        {
+          "src": "kobe",
+          "level": "tv",
+          "year": 2014,
+          "v": 88,
+          "as": "ラブライブ!"
+        }
+      ]
+    },
+    "tv:60728": {
+      "title": "킬라킬",
+      "orig": "キルラキル",
+      "year": 2013,
+      "value": 80,
+      "honors": [
+        {
+          "src": "jmaf",
+          "level": "selection",
+          "year": 2014,
+          "v": 80,
+          "as": "キルラキル"
+        }
+      ]
+    },
+    "tv:60863": {
+      "title": "하이큐!!",
+      "orig": "ハイキュー!!",
+      "year": 2014,
+      "value": 90,
+      "honors": [
+        {
+          "src": "ign-alltime",
+          "level": "#25",
+          "year": null,
+          "v": 90,
+          "as": "Haikyu!!",
+          "tmdbName": "Haikyu!!"
+        }
+      ]
+    },
+    "tv:61421": {
+      "title": "잔향의 테러",
+      "orig": "残響のテロル",
+      "year": 2014,
+      "value": 80,
+      "honors": [
+        {
+          "src": "jmaf",
+          "level": "selection",
+          "year": 2014,
+          "v": 80,
+          "as": "残響のテロル"
+        }
+      ]
+    },
+    "tv:62564": {
+      "title": "울려라! 유포니엄",
+      "orig": "響け！ユーフォニアム",
+      "year": 2015,
+      "value": 88,
+      "honors": [
+        {
+          "src": "paste-2020s",
+          "level": "#19",
+          "year": null,
+          "v": 86,
+          "as": "Sound! Euphonium",
+          "tmdbName": "Sound! Euphonium"
+        },
+        {
+          "src": "paste-2024",
+          "level": "#7",
+          "year": 2024,
+          "v": 82,
+          "as": "Sound! Euphonium 3",
+          "tmdbName": "Sound! Euphonium"
+        }
+      ]
+    },
+    "tv:63164": {
+      "title": "개구리 중사 케로로",
+      "orig": "ケロロ軍曹",
+      "year": 2004,
+      "value": 76,
+      "honors": [
+        {
+          "src": "taaf",
+          "level": "excellence",
+          "year": 2005,
+          "v": 76,
+          "as": "ケロロ軍曹"
+        }
+      ]
+    },
+    "tv:64492": {
+      "title": "시로바코",
+      "orig": "SHIROBAKO",
+      "year": 2014,
+      "value": 92,
+      "honors": [
+        {
+          "src": "kobe",
+          "level": "tv",
+          "year": 2015,
+          "v": 88,
+          "as": "SHIROBAKO"
+        },
+        {
+          "src": "taaf",
+          "level": "grand",
+          "year": 2016,
+          "v": 82,
+          "as": "SHIROBAKO"
+        },
+        {
+          "src": "jmaf",
+          "level": "selection",
+          "year": 2015,
+          "v": 80,
+          "as": "SHIROBAKO"
+        }
+      ]
+    },
+    "tv:65249": {
+      "title": "나만이 없는 거리",
+      "orig": "僕だけがいない街",
+      "year": 2016,
+      "value": 80,
+      "honors": [
+        {
+          "src": "jmaf",
+          "level": "selection",
+          "year": 2017,
+          "v": 80,
+          "as": "僕だけがいない街"
+        }
+      ]
+    },
+    "tv:65930": {
+      "title": "나의 히어로 아카데미아",
+      "orig": "僕のヒーローアカデミア",
+      "year": 2016,
+      "value": 96,
+      "honors": [
+        {
+          "src": "ign-alltime",
+          "level": "#22",
+          "year": null,
+          "v": 90,
+          "as": "My Hero Academia",
+          "tmdbName": "My Hero Academia"
+        },
+        {
+          "src": "paste-2023",
+          "level": "#6",
+          "year": 2023,
+          "v": 82,
+          "as": "My Hero Academia",
+          "tmdbName": "My Hero Academia"
+        },
+        {
+          "src": "avclub-2025",
+          "level": "#8",
+          "year": 2025,
+          "v": 82,
+          "as": "My Hero Academia",
+          "tmdbName": "My Hero Academia"
+        },
+        {
+          "src": "paste-2024",
+          "level": "mention",
+          "year": 2024,
+          "v": 76,
+          "as": "My Hero Academia Season 7",
+          "tmdbName": "My Hero Academia"
+        }
+      ]
+    },
+    "tv:65945": {
+      "title": "갑철성의 카바네리",
+      "orig": "甲鉄城のカバネリ",
+      "year": 2016,
+      "value": 80,
+      "honors": [
+        {
+          "src": "jmaf",
+          "level": "selection",
+          "year": 2017,
+          "v": 80,
+          "as": "甲鉄城のカバネリ"
+        }
+      ]
+    },
+    "tv:65952": {
+      "title": "배를 엮다",
+      "orig": "舟を編む",
+      "year": 2016,
+      "value": 86,
+      "honors": [
+        {
+          "src": "jmaf",
+          "level": "newface",
+          "year": 2018,
+          "v": 86,
+          "as": "舟を編む"
+        }
+      ]
+    },
+    "tv:66562": {
+      "title": "요괴워치",
+      "orig": "妖怪ウォッチ",
+      "year": 2014,
+      "value": 76,
+      "honors": [
+        {
+          "src": "taaf",
+          "level": "excellence",
+          "year": 2015,
+          "v": 76,
+          "as": "妖怪ウォッチ"
+        }
+      ]
+    },
+    "tv:66875": {
+      "title": "논논비요리",
+      "orig": "のんのんびより",
+      "year": 2013,
+      "value": 86,
+      "honors": [
+        {
+          "src": "paste-2020s",
+          "level": "#23",
+          "year": null,
+          "v": 86,
+          "as": "Non Non Biyori",
+          "tmdbName": "Non Non Biyori"
+        }
+      ]
+    },
+    "tv:67075": {
+      "title": "모브사이코 100",
+      "orig": "モブサイコ100",
+      "year": 2016,
+      "value": 97,
+      "honors": [
+        {
+          "src": "ign-alltime",
+          "level": "#6",
+          "year": null,
+          "v": 93,
+          "as": "Mob Psycho 100",
+          "tmdbName": "Mob Psycho 100"
+        },
+        {
+          "src": "paste-2020s",
+          "level": "#1",
+          "year": null,
+          "v": 90,
+          "as": "Mob Psycho 100",
+          "tmdbName": "Mob Psycho 100"
+        },
+        {
+          "src": "paste-2022",
+          "level": "#7",
+          "year": 2022,
+          "v": 82,
+          "as": "Mob Psycho 100 III",
+          "tmdbName": "Mob Psycho 100"
+        },
+        {
+          "src": "jmaf",
+          "level": "selection",
+          "year": 2017,
+          "v": 80,
+          "as": "モブサイコ100"
+        }
+      ]
+    },
+    "tv:68129": {
+      "title": "유리!!! on ICE",
+      "orig": "ユーリ!!! on ICE",
+      "year": 2016,
+      "value": 82,
+      "honors": [
+        {
+          "src": "taaf",
+          "level": "grand",
+          "year": 2017,
+          "v": 82,
+          "as": "ユーリ!!! on ICE"
+        }
+      ]
+    },
+    "tv:72636": {
+      "title": "메이드 인 어비스",
+      "orig": "メイドインアビス",
+      "year": 2017,
+      "value": 94,
+      "honors": [
+        {
+          "src": "ign-alltime",
+          "level": "#21",
+          "year": null,
+          "v": 90,
+          "as": "Made in Abyss",
+          "tmdbName": "Made in Abyss"
+        },
+        {
+          "src": "paste-2022",
+          "level": "#6",
+          "year": 2022,
+          "v": 82,
+          "as": "Made in Abyss: The Golden City of the Scorching Sun",
+          "tmdbName": "Made in Abyss"
+        },
+        {
+          "src": "jmaf",
+          "level": "selection",
+          "year": 2018,
+          "v": 80,
+          "as": "メイドインアビス"
+        }
+      ]
+    },
+    "tv:75208": {
+      "title": "데빌맨 크라이베이비",
+      "orig": "DEVILMAN crybaby",
+      "year": 2018,
+      "value": 92,
+      "honors": [
+        {
+          "src": "ign-alltime",
+          "level": "#15",
+          "year": null,
+          "v": 90,
+          "as": "Devilman Crybaby",
+          "tmdbName": "Devilman Crybaby"
+        },
+        {
+          "src": "jmaf",
+          "level": "selection",
+          "year": 2019,
+          "v": 80,
+          "as": "DEVILMAN crybaby"
+        }
+      ]
+    },
+    "tv:77529": {
+      "title": "B: 더 비기닝",
+      "orig": "B: The Beginning",
+      "year": 2018,
+      "value": 80,
+      "honors": [
+        {
+          "src": "jmaf",
+          "level": "selection",
+          "year": 2019,
+          "v": 80,
+          "as": "B：The Beginning"
+        }
+      ]
+    },
+    "tv:78473": {
+      "title": "드래곤 파일럿: 히소네와 마소땅",
+      "orig": "ひそねとまそたん",
+      "year": 2018,
+      "value": 90,
+      "honors": [
+        {
+          "src": "jmaf",
+          "level": "excellence",
+          "year": 2019,
+          "v": 90,
+          "as": "ひそねとまそたん"
+        }
+      ]
+    },
+    "tv:80007": {
+      "title": "개그만화 보기 좋은 날",
+      "orig": "増田こうすけ劇場 ギャグマンガ日和",
+      "year": 2005,
+      "value": 80,
+      "honors": [
+        {
+          "src": "jmaf",
+          "level": "selection",
+          "year": 2005,
+          "v": 80,
+          "as": "増田こうすけ劇場 ギャグマンガ日和"
+        }
+      ]
+    },
+    "tv:82895": {
+      "title": "SSSS.그리드맨",
+      "orig": "SSSS.GRIDMAN",
+      "year": 2018,
+      "value": 80,
+      "honors": [
+        {
+          "src": "jmaf",
+          "level": "selection",
+          "year": 2020,
+          "v": 80,
+          "as": "SSSS.GRIDMAN"
+        }
+      ]
+    },
+    "tv:83100": {
+      "title": "도로로",
+      "orig": "どろろ",
+      "year": 2019,
+      "value": 80,
+      "honors": [
+        {
+          "src": "jmaf",
+          "level": "selection",
+          "year": 2020,
+          "v": 80,
+          "as": "どろろ"
+        }
+      ]
+    },
+    "tv:85937": {
+      "title": "귀멸의 칼날",
+      "orig": "鬼滅の刃",
+      "year": 2019,
+      "value": 92,
+      "honors": [
+        {
+          "src": "ign-alltime",
+          "level": "#14",
+          "year": null,
+          "v": 90,
+          "as": "Demon Slayer: Kimetsu no Yaiba",
+          "tmdbName": "Demon Slayer: Kimetsu no Yaiba"
+        },
+        {
+          "src": "taaf",
+          "level": "grand",
+          "year": 2020,
+          "v": 82,
+          "as": "鬼滅の刃"
+        }
+      ]
+    },
+    "tv:85991": {
+      "title": "후르츠 바스켓",
+      "orig": "フルーツバスケット",
+      "year": 2019,
+      "value": 90,
+      "honors": [
+        {
+          "src": "paste-2020s",
+          "level": "#3",
+          "year": null,
+          "v": 90,
+          "as": "Fruits Basket (2019)",
+          "tmdbName": "Fruits Basket"
+        }
+      ]
+    },
+    "tv:88803": {
+      "title": "빈란드 사가",
+      "orig": "ヴィンランド・サガ",
+      "year": 2019,
+      "value": 92,
+      "honors": [
+        {
+          "src": "paste-2020s",
+          "level": "#2",
+          "year": null,
+          "v": 90,
+          "as": "Vinland Saga",
+          "tmdbName": "Vinland Saga"
+        },
+        {
+          "src": "paste-2023",
+          "level": "#1",
+          "year": 2023,
+          "v": 88,
+          "as": "Vinland Saga",
+          "tmdbName": "Vinland Saga"
+        }
+      ]
+    },
+    "tv:90937": {
+      "title": "비스타즈",
+      "orig": "BEASTARS",
+      "year": 2019,
+      "value": 80,
+      "honors": [
+        {
+          "src": "jmaf",
+          "level": "selection",
+          "year": 2020,
+          "v": 80,
+          "as": "BEASTARS"
+        }
+      ]
+    },
+    "tv:91997": {
+      "title": "플루토",
+      "orig": "PLUTO",
+      "year": 2023,
+      "value": 92,
+      "honors": [
+        {
+          "src": "paste-2020s",
+          "level": "#8",
+          "year": null,
+          "v": 90,
+          "as": "Pluto",
+          "tmdbName": "PLUTO"
+        },
+        {
+          "src": "paste-2023",
+          "level": "#4",
+          "year": 2023,
+          "v": 85,
+          "as": "Pluto",
+          "tmdbName": "PLUTO"
+        }
+      ]
+    },
+    "tv:92090": {
+      "title": "무한의 주인: Immortal",
+      "orig": "無限の住人-IMMORTAL-",
+      "year": 2019,
+      "value": 80,
+      "honors": [
+        {
+          "src": "jmaf",
+          "level": "selection",
+          "year": 2021,
+          "v": 80,
+          "as": "無限の住人-IMMORTAL-"
+        }
+      ]
+    },
+    "tv:94404": {
+      "title": "도로헤도로",
+      "orig": "ドロヘドロ",
+      "year": 2020,
+      "value": 86,
+      "honors": [
+        {
+          "src": "paste-2020s",
+          "level": "#22",
+          "year": null,
+          "v": 86,
+          "as": "Dorohedoro",
+          "tmdbName": "Dorohedoro"
+        }
+      ]
+    },
+    "tv:94423": {
+      "title": "일본 침몰 2020",
+      "orig": "日本沈没2020",
+      "year": 2020,
+      "value": 80,
+      "honors": [
+        {
+          "src": "jmaf",
+          "level": "selection",
+          "year": 2021,
+          "v": 80,
+          "as": "日本沈没2020"
+        }
+      ]
+    },
+    "tv:95479": {
+      "title": "주술회전",
+      "orig": "呪術廻戦",
+      "year": 2020,
+      "value": 82,
+      "honors": [
+        {
+          "src": "taaf",
+          "level": "grand",
+          "year": 2022,
+          "v": 82,
+          "as": "呪術廻戦"
+        }
+      ]
+    },
+    "tv:100436": {
+      "title": "아쿠다마 드라이브",
+      "orig": "アクダマドライブ",
+      "year": 2020,
+      "value": 86,
+      "honors": [
+        {
+          "src": "paste-2020s",
+          "level": "#21",
+          "year": null,
+          "v": 86,
+          "as": "Akudama Drive",
+          "tmdbName": "Akudama Drive"
+        }
+      ]
+    },
+    "tv:100565": {
+      "title": "86 에이티식스",
+      "orig": "８６―エイティシックス―",
+      "year": 2021,
+      "value": 86,
+      "honors": [
+        {
+          "src": "paste-2020s",
+          "level": "#14",
+          "year": null,
+          "v": 86,
+          "as": "86",
+          "tmdbName": "86 EIGHTY-SIX"
+        }
+      ]
+    },
+    "tv:105248": {
+      "title": "사이버펑크: 엣지러너",
+      "orig": "Cyberpunk: Edgerunners",
+      "year": 2022,
+      "value": 89,
+      "honors": [
+        {
+          "src": "paste-2022",
+          "level": "#3",
+          "year": 2022,
+          "v": 85,
+          "as": "Cyberpunk: Edgerunners",
+          "tmdbName": "Cyberpunk: Edgerunners"
+        },
+        {
+          "src": "ann-2026",
+          "level": "#6",
+          "year": 2026,
+          "v": 82,
+          "as": "Cyberpunk: Edgerunners 2",
+          "tmdbName": "Cyberpunk: Edgerunners"
+        },
+        {
+          "src": "paste-2020s",
+          "level": "mention",
+          "year": null,
+          "v": 80,
+          "as": "Cyberpunk: Edgerunners",
+          "tmdbName": "Cyberpunk: Edgerunners"
+        }
+      ]
+    },
+    "tv:114410": {
+      "title": "체인소 맨",
+      "orig": "チェンソーマン",
+      "year": 2022,
+      "value": 87,
+      "honors": [
+        {
+          "src": "paste-2022",
+          "level": "#2",
+          "year": 2022,
+          "v": 85,
+          "as": "Chainsaw Man",
+          "tmdbName": "Chainsaw Man"
+        },
+        {
+          "src": "paste-2020s",
+          "level": "mention",
+          "year": null,
+          "v": 80,
+          "as": "Chainsaw Man",
+          "tmdbName": "Chainsaw Man"
+        }
+      ]
+    },
+    "tv:116727": {
+      "title": "오드 택시",
+      "orig": "オッドタクシー",
+      "year": 2021,
+      "value": 92,
+      "honors": [
+        {
+          "src": "paste-2020s",
+          "level": "#10",
+          "year": null,
+          "v": 90,
+          "as": "Odd Taxi",
+          "tmdbName": "ODDTAXI"
+        },
+        {
+          "src": "jmaf",
+          "level": "newface",
+          "year": 2022,
+          "v": 86,
+          "as": "オッドタクシー"
+        }
+      ]
+    },
+    "tv:120089": {
+      "title": "스파이 패밀리",
+      "orig": "SPY×FAMILY",
+      "year": 2022,
+      "value": 94,
+      "honors": [
+        {
+          "src": "paste-2022",
+          "level": "#1",
+          "year": 2022,
+          "v": 88,
+          "as": "Spy x Family",
+          "tmdbName": "SPY x FAMILY"
+        },
+        {
+          "src": "paste-2020s",
+          "level": "#25",
+          "year": null,
+          "v": 86,
+          "as": "Spy x Family",
+          "tmdbName": "SPY x FAMILY"
+        },
+        {
+          "src": "paste-2023",
+          "level": "#3",
+          "year": 2023,
+          "v": 85,
+          "as": "Spy x Family",
+          "tmdbName": "SPY x FAMILY"
+        },
+        {
+          "src": "taaf",
+          "level": "grand",
+          "year": 2023,
+          "v": 82,
+          "as": "SPY×FAMILY"
+        }
+      ]
+    },
+    "tv:123249": {
+      "title": "그 비스크 돌은 사랑을 한다",
+      "orig": "その着せ替え人形は恋をする",
+      "year": 2022,
+      "value": 86,
+      "honors": [
+        {
+          "src": "paste-2022",
+          "level": "#9",
+          "year": 2022,
+          "v": 82,
+          "as": "My Dress-Up Darling",
+          "tmdbName": "My Dress-Up Darling"
+        },
+        {
+          "src": "avclub-2025",
+          "level": "#9",
+          "year": 2025,
+          "v": 82,
+          "as": "My Dress-Up Darling",
+          "tmdbName": "My Dress-Up Darling"
+        },
+        {
+          "src": "ann-2025",
+          "level": "#9",
+          "year": 2025,
+          "v": 82,
+          "as": "My Dress-Up Darling Season 2",
+          "tmdbName": "My Dress-Up Darling"
+        }
+      ]
+    },
+    "tv:137390": {
+      "title": "버디 윙 -골프 소녀들의 이야기-",
+      "orig": "BIRDIE WING -Golf Girls' Story-",
+      "year": 2022,
+      "value": 82,
+      "honors": [
+        {
+          "src": "paste-2022",
+          "level": "#10",
+          "year": 2022,
+          "v": 82,
+          "as": "Birdie Wing Golf Girls' Story",
+          "tmdbName": "BIRDIE WING -Golf Girls' Story-"
+        }
+      ]
+    },
+    "tv:139130": {
+      "title": "스킵과 로퍼",
+      "orig": "スキップとローファー",
+      "year": 2023,
+      "value": 88,
+      "honors": [
+        {
+          "src": "paste-2020s",
+          "level": "#11",
+          "year": null,
+          "v": 86,
+          "as": "Skip and Loafer",
+          "tmdbName": "Skip and Loafer"
+        },
+        {
+          "src": "paste-2023",
+          "level": "#13",
+          "year": 2023,
+          "v": 78,
+          "as": "Skip and Loafer",
+          "tmdbName": "Skip and Loafer"
+        }
+      ]
+    },
+    "tv:155292": {
+      "title": "스콧 필그림, 날아오르다!",
+      "orig": "Scott Pilgrim Takes Off",
+      "year": 2023,
+      "value": 85,
+      "honors": [
+        {
+          "src": "paste-2023",
+          "level": "#2",
+          "year": 2023,
+          "v": 85,
+          "as": "Scott Pilgrim Takes Off",
+          "tmdbName": "Scott Pilgrim Takes Off"
+        }
+      ]
+    },
+    "tv:158373": {
+      "title": "니어:오토마타 Ver1.1a",
+      "orig": "NieR:Automata Ver1.1a",
+      "year": 2023,
+      "value": 78,
+      "honors": [
+        {
+          "src": "paste-2024",
+          "level": "#11",
+          "year": 2024,
+          "v": 78,
+          "as": "Nier: Automata Ver1.1a Part 2",
+          "tmdbName": "NieR:Automata Ver1.1a"
+        }
+      ]
+    },
+    "tv:196944": {
+      "title": "나의 행복한 결혼",
+      "orig": "わたしの幸せな結婚",
+      "year": 2023,
+      "value": 76,
+      "honors": [
+        {
+          "src": "paste-2023",
+          "level": "mention",
+          "year": 2023,
+          "v": 76,
+          "as": "My Happy Marriage",
+          "tmdbName": "My Happy Marriage"
+        }
+      ]
+    },
+    "tv:196950": {
+      "title": "고깔모자의 아틀리에",
+      "orig": "とんがり帽子のアトリエ",
+      "year": 2026,
+      "value": 85,
+      "honors": [
+        {
+          "src": "ann-2026",
+          "level": "#3",
+          "year": 2026,
+          "v": 85,
+          "as": "Witch Hat Atelier",
+          "tmdbName": "Witch Hat Atelier"
+        }
+      ]
+    },
+    "tv:203737": {
+      "title": "【최애의 아이】",
+      "orig": "【推しの子】",
+      "year": 2023,
+      "value": 88,
+      "honors": [
+        {
+          "src": "taaf",
+          "level": "grand",
+          "year": 2024,
+          "v": 82,
+          "as": "【推しの子】"
+        },
+        {
+          "src": "paste-2023",
+          "level": "#7",
+          "year": 2023,
+          "v": 82,
+          "as": "[Oshi no Ko]",
+          "tmdbName": "【OSHI NO KO】"
+        },
+        {
+          "src": "paste-2024",
+          "level": "#10",
+          "year": 2024,
+          "v": 82,
+          "as": "Oshi No Ko Season 2",
+          "tmdbName": "【OSHI NO KO】"
+        },
+        {
+          "src": "paste-2020s",
+          "level": "mention",
+          "year": null,
+          "v": 80,
+          "as": "Oshi No Ko",
+          "tmdbName": "【OSHI NO KO】"
+        }
+      ]
+    },
+    "tv:204635": {
+      "title": "지. -지구의 운동에 대하여-",
+      "orig": "チ。―地球の運動について―",
+      "year": 2024,
+      "value": 87,
+      "honors": [
+        {
+          "src": "avclub-2025",
+          "level": "#3",
+          "year": 2025,
+          "v": 85,
+          "as": "Orb: On The Movements Of The Earth",
+          "tmdbName": "Orb: On the Movements of the Earth"
+        },
+        {
+          "src": "paste-2024",
+          "level": "#6",
+          "year": 2024,
+          "v": 82,
+          "as": "Orb: On the Movements of the Earth",
+          "tmdbName": "Orb: On the Movements of the Earth"
+        }
+      ]
+    },
+    "tv:207250": {
+      "title": "내 마음의 위험한 녀석",
+      "orig": "僕の心のヤバイやつ",
+      "year": 2023,
+      "value": 88,
+      "honors": [
+        {
+          "src": "paste-2020s",
+          "level": "#24",
+          "year": null,
+          "v": 86,
+          "as": "The Dangers in My Heart",
+          "tmdbName": "The Dangers in My Heart"
+        },
+        {
+          "src": "paste-2024",
+          "level": "#9",
+          "year": 2024,
+          "v": 82,
+          "as": "The Dangers in My Heart",
+          "tmdbName": "The Dangers in My Heart"
+        }
+      ]
+    },
+    "tv:207347": {
+      "title": "푸른 상자",
+      "orig": "アオのハコ",
+      "year": 2024,
+      "value": 76,
+      "honors": [
+        {
+          "src": "paste-2024",
+          "level": "mention",
+          "year": 2024,
+          "v": 76,
+          "as": "Blue Box",
+          "tmdbName": "Blue Box"
+        }
+      ]
+    },
+    "tv:207784": {
+      "title": "던전밥",
+      "orig": "ダンジョン飯",
+      "year": 2024,
+      "value": 92,
+      "honors": [
+        {
+          "src": "paste-2020s",
+          "level": "#9",
+          "year": null,
+          "v": 90,
+          "as": "Delicious in Dungeon",
+          "tmdbName": "Delicious in Dungeon"
+        },
+        {
+          "src": "paste-2024",
+          "level": "#2",
+          "year": 2024,
+          "v": 85,
+          "as": "Delicious in Dungeon",
+          "tmdbName": "Delicious in Dungeon"
+        }
+      ]
+    },
+    "tv:207965": {
+      "title": "전생 왕녀와 천재 영애의 마법 혁명",
+      "orig": "転生王女と天才令嬢の魔法革命",
+      "year": 2023,
+      "value": 78,
+      "honors": [
+        {
+          "src": "paste-2023",
+          "level": "#15",
+          "year": 2023,
+          "v": 78,
+          "as": "The Magical Revolution of the Reincarnated Princess and the Genius Young Lady",
+          "tmdbName": "The Magical Revolution of the Reincarnated Princess and the Genius Young Lady"
+        }
+      ]
+    },
+    "tv:208891": {
+      "title": "천국대마경",
+      "orig": "天国大魔境",
+      "year": 2023,
+      "value": 82,
+      "honors": [
+        {
+          "src": "paste-2023",
+          "level": "#10",
+          "year": 2023,
+          "v": 82,
+          "as": "Heavenly Delusion/Tengoku Daimakyo",
+          "tmdbName": "Tengoku Daimakyo"
+        }
+      ]
+    },
+    "tv:209077": {
+      "title": "언데드 언럭",
+      "orig": "アンデッドアンラック",
+      "year": 2023,
+      "value": 78,
+      "honors": [
+        {
+          "src": "paste-2024",
+          "level": "#13",
+          "year": 2024,
+          "v": 78,
+          "as": "Undead Unluck",
+          "tmdbName": "Undead Unluck"
+        }
+      ]
+    },
+    "tv:209867": {
+      "title": "장송의 프리렌",
+      "orig": "葬送のフリーレン",
+      "year": 2023,
+      "value": 96,
+      "honors": [
+        {
+          "src": "paste-2020s",
+          "level": "#7",
+          "year": null,
+          "v": 90,
+          "as": "Frieren: Beyond Journey's End",
+          "tmdbName": "Frieren: Beyond Journey's End"
+        },
+        {
+          "src": "paste-2023",
+          "level": "#5",
+          "year": 2023,
+          "v": 85,
+          "as": "Frieren: Beyond Journey's End",
+          "tmdbName": "Frieren: Beyond Journey's End"
+        },
+        {
+          "src": "paste-2024",
+          "level": "#5",
+          "year": 2024,
+          "v": 85,
+          "as": "Frieren: Beyond Journey's End",
+          "tmdbName": "Frieren: Beyond Journey's End"
+        },
+        {
+          "src": "taaf",
+          "level": "grand",
+          "year": 2025,
+          "v": 82,
+          "as": "葬送のフリーレン"
+        },
+        {
+          "src": "ann-2026",
+          "level": "#9",
+          "year": 2026,
+          "v": 82,
+          "as": "Frieren: Beyond Journey's End Season 2",
+          "tmdbName": "Frieren: Beyond Journey's End"
+        }
+      ]
+    },
+    "tv:212273": {
+      "title": "종말 트레인은 어디로 향하나?",
+      "orig": "終末トレインどこへいく？",
+      "year": 2024,
+      "value": 78,
+      "honors": [
+        {
+          "src": "paste-2024",
+          "level": "#15",
+          "year": 2024,
+          "v": 78,
+          "as": "Train to the End of the World",
+          "tmdbName": "Train to the End of the World"
+        }
+      ]
+    },
+    "tv:216269": {
+      "title": "내 최애는 악역 영애",
+      "orig": "私の推しは悪役令嬢。",
+      "year": 2023,
+      "value": 76,
+      "honors": [
+        {
+          "src": "paste-2023",
+          "level": "mention",
+          "year": 2023,
+          "v": 76,
+          "as": "I'm in Love with the Villainess",
+          "tmdbName": "I'm in Love with the Villainess"
+        }
+      ]
+    },
+    "tv:217766": {
+      "title": "좀100 ~좀비가 되기 전에 하고 싶은 100가지~",
+      "orig": "ゾン100～ゾンビになるまでにしたい100のこと～",
+      "year": 2023,
+      "value": 78,
+      "honors": [
+        {
+          "src": "paste-2023",
+          "level": "#11",
+          "year": 2023,
+          "v": 78,
+          "as": "Zom 100: Bucket List of the Dead",
+          "tmdbName": "Zom 100: Bucket List of the Dead"
+        }
+      ]
+    },
+    "tv:220542": {
+      "title": "약사의 혼잣말",
+      "orig": "薬屋のひとりごと",
+      "year": 2023,
+      "value": 96,
+      "honors": [
+        {
+          "src": "paste-2020s",
+          "level": "#5",
+          "year": null,
+          "v": 90,
+          "as": "The Apothecary Diaries",
+          "tmdbName": "The Apothecary Diaries"
+        },
+        {
+          "src": "paste-2024",
+          "level": "#1",
+          "year": 2024,
+          "v": 88,
+          "as": "The Apothecary Diaries",
+          "tmdbName": "The Apothecary Diaries"
+        },
+        {
+          "src": "avclub-2025",
+          "level": "#1",
+          "year": 2025,
+          "v": 88,
+          "as": "The Apothecary Diaries",
+          "tmdbName": "The Apothecary Diaries"
+        },
+        {
+          "src": "ann-2025",
+          "level": "#2",
+          "year": 2025,
+          "v": 85,
+          "as": "The Apothecary Diaries Season 2",
+          "tmdbName": "The Apothecary Diaries"
+        },
+        {
+          "src": "ann-2026",
+          "level": "#8",
+          "year": 2026,
+          "v": 82,
+          "as": "The Apothecary Diaries Season 3",
+          "tmdbName": "The Apothecary Diaries"
+        },
+        {
+          "src": "paste-2023",
+          "level": "#12",
+          "year": 2023,
+          "v": 78,
+          "as": "The Apothecary Diaries",
+          "tmdbName": "The Apothecary Diaries"
+        }
+      ]
+    },
+    "tv:222785": {
+      "title": "언데드 걸 머더 파르스",
+      "orig": "アンデッドガール・マーダーファルス",
+      "year": 2023,
+      "value": 76,
+      "honors": [
+        {
+          "src": "paste-2023",
+          "level": "mention",
+          "year": 2023,
+          "v": 76,
+          "as": "Undead Murder Farce",
+          "tmdbName": "Undead Murder Farce"
+        }
+      ]
+    },
+    "tv:224207": {
+      "title": "BanG Dream! It's MyGO!!!!!",
+      "orig": "BanG Dream! It's MyGO!!!!!",
+      "year": 2023,
+      "value": 88,
+      "honors": [
+        {
+          "src": "paste-2020s",
+          "level": "#16",
+          "year": null,
+          "v": 86,
+          "as": "BanG Dream!! It's My Go!!!!!",
+          "tmdbName": "BanG Dream! It's MyGO!!!!!"
+        },
+        {
+          "src": "paste-2023",
+          "level": "#14",
+          "year": 2023,
+          "v": 78,
+          "as": "BanG Dream!! It's My Go!!!!!",
+          "tmdbName": "BanG Dream! It's MyGO!!!!!"
+        }
+      ]
+    },
+    "tv:230059": {
+      "title": "손끝과 연연",
+      "orig": "ゆびさきと恋々",
+      "year": 2024,
+      "value": 76,
+      "honors": [
+        {
+          "src": "paste-2024",
+          "level": "mention",
+          "year": 2024,
+          "v": 76,
+          "as": "A Sign of Affection",
+          "tmdbName": "A Sign of Affection"
+        }
+      ]
+    },
+    "tv:236994": {
+      "title": "드래곤볼 다이마",
+      "orig": "ドラゴンボールDAIMA",
+      "year": 2024,
+      "value": 78,
+      "honors": [
+        {
+          "src": "paste-2024",
+          "level": "#14",
+          "year": 2024,
+          "v": 78,
+          "as": "Dragon Ball Daima",
+          "tmdbName": "Dragon Ball DAIMA"
+        }
+      ]
+    },
+    "tv:237529": {
+      "title": "메달리스트",
+      "orig": "メダリスト",
+      "year": 2025,
+      "value": 85,
+      "honors": [
+        {
+          "src": "avclub-2025",
+          "level": "#4",
+          "year": 2025,
+          "v": 85,
+          "as": "Medalist",
+          "tmdbName": "Medalist"
+        }
+      ]
+    },
+    "tv:240411": {
+      "title": "단다단",
+      "orig": "ダンダダン",
+      "year": 2024,
+      "value": 92,
+      "honors": [
+        {
+          "src": "ann-2025",
+          "level": "#1",
+          "year": 2025,
+          "v": 88,
+          "as": "DAN DA DAN Season 2",
+          "tmdbName": "Dan Da Dan"
+        },
+        {
+          "src": "paste-2024",
+          "level": "#4",
+          "year": 2024,
+          "v": 85,
+          "as": "Dan Da Dan",
+          "tmdbName": "Dan Da Dan"
+        },
+        {
+          "src": "avclub-2025",
+          "level": "mention",
+          "year": 2025,
+          "v": 76,
+          "as": "Dan Da Dan",
+          "tmdbName": "Dan Da Dan"
+        }
+      ]
+    },
+    "tv:241928": {
+      "title": "걸즈 밴드 크라이",
+      "orig": "ガールズバンドクライ",
+      "year": 2024,
+      "value": 88,
+      "honors": [
+        {
+          "src": "paste-2020s",
+          "level": "#18",
+          "year": null,
+          "v": 86,
+          "as": "Girls Band Cry",
+          "tmdbName": "Girls Band Cry"
+        },
+        {
+          "src": "paste-2024",
+          "level": "#3",
+          "year": 2024,
+          "v": 85,
+          "as": "Girls Band Cry",
+          "tmdbName": "Girls Band Cry"
+        }
+      ]
+    },
+    "tv:249882": {
+      "title": "전수.",
+      "orig": "全修。",
+      "year": 2025,
+      "value": 85,
+      "honors": [
+        {
+          "src": "ann-2025",
+          "level": "#4",
+          "year": 2025,
+          "v": 85,
+          "as": "ZENSHU.",
+          "tmdbName": "ZENSHU"
+        }
+      ]
+    },
+    "tv:253476": {
+      "title": "위국일기",
+      "orig": "違国日記",
+      "year": 2026,
+      "value": 85,
+      "honors": [
+        {
+          "src": "ann-2026",
+          "level": "#2",
+          "year": 2026,
+          "v": 85,
+          "as": "Journal with Witch",
+          "tmdbName": "Journal with Witch"
+        }
+      ]
+    },
+    "tv:254987": {
+      "title": "데드데드 데몬즈 디디디디 디스트럭션",
+      "orig": "デッドデッドデーモンズデデデデデストラクション",
+      "year": 2024,
+      "value": 84,
+      "honors": [
+        {
+          "src": "paste-2024",
+          "level": "#8",
+          "year": 2024,
+          "v": 82,
+          "as": "Dead Dead Demon's Dededede Destruction",
+          "tmdbName": "DEAD DEAD DEMONS DEDEDEDE DESTRUCTION"
+        },
+        {
+          "src": "paste-2020s",
+          "level": "mention",
+          "year": null,
+          "v": 80,
+          "as": "Dead Demon's Dededede Destruction",
+          "tmdbName": "DEAD DEAD DEMONS DEDEDEDE DESTRUCTION"
+        }
+      ]
+    },
+    "tv:259140": {
+      "title": "란마1/2",
+      "orig": "らんま1/2",
+      "year": 2024,
+      "value": 78,
+      "honors": [
+        {
+          "src": "paste-2024",
+          "level": "#12",
+          "year": 2024,
+          "v": 78,
+          "as": "Ranma ½",
+          "tmdbName": "Ranma1/2"
+        }
+      ]
+    },
+    "tv:260523": {
+      "title": "록은 숙녀의 소양이기에",
+      "orig": "ロックは淑女の嗜みでして",
+      "year": 2025,
+      "value": 76,
+      "honors": [
+        {
+          "src": "avclub-2025",
+          "level": "mention",
+          "year": 2025,
+          "v": 76,
+          "as": "Rock Is A Lady's Modesty",
+          "tmdbName": "Rock Is a Lady's Modesty"
+        }
+      ]
+    },
+    "tv:260689": {
+      "title": "네거포지 앵글러",
+      "orig": "ネガポジアングラー",
+      "year": 2024,
+      "value": 76,
+      "honors": [
+        {
+          "src": "paste-2024",
+          "level": "mention",
+          "year": 2024,
+          "v": 76,
+          "as": "Negative Positive Angler",
+          "tmdbName": "Negative Positive Angler"
+        }
+      ]
+    },
+    "tv:262700": {
+      "title": "우마무스메: 신데렐라 그레이",
+      "orig": "ウマ娘 シンデレラグレイ",
+      "year": 2025,
+      "value": 76,
+      "honors": [
+        {
+          "src": "avclub-2025",
+          "level": "mention",
+          "year": 2025,
+          "v": 76,
+          "as": "Umamusume: Cinderella Gray",
+          "tmdbName": "Umamusume: Cinderella Gray"
+        }
+      ]
+    },
+    "tv:271607": {
+      "title": "향기로운 꽃은 늠름하게 핀다",
+      "orig": "薫る花は凛と咲く",
+      "year": 2025,
+      "value": 82,
+      "honors": [
+        {
+          "src": "avclub-2025",
+          "level": "#7",
+          "year": 2025,
+          "v": 82,
+          "as": "The Fragrant Flower Blooms With Dignity",
+          "tmdbName": "The Fragrant Flower Blooms with Dignity"
+        }
+      ]
+    },
+    "tv:277513": {
+      "title": "내가 연인이 될 수 있을 리 없잖아, 무리무리! (※무리가 아니었다?!)",
+      "orig": "わたしが恋人になれるわけないじゃん、ムリムリ！（※ムリじゃなかった!?）",
+      "year": 2025,
+      "value": 82,
+      "honors": [
+        {
+          "src": "avclub-2025",
+          "level": "#6",
+          "year": 2025,
+          "v": 82,
+          "as": "There's No Freaking Way I'll Be Your Lover! Unless…",
+          "tmdbName": "There's No Freaking Way I'll Be Your Lover! Unless..."
+        }
+      ]
+    },
+    "tv:277665": {
+      "title": "앤 셜리",
+      "orig": "アン・シャーリー",
+      "year": 2025,
+      "value": 76,
+      "honors": [
+        {
+          "src": "avclub-2025",
+          "level": "mention",
+          "year": 2025,
+          "v": 76,
+          "as": "Anne Shirley",
+          "tmdbName": "Anne Shirley"
+        }
+      ]
+    },
+    "tv:278196": {
+      "title": "히카루가 죽은 여름",
+      "orig": "光が死んだ夏",
+      "year": 2025,
+      "value": 87,
+      "honors": [
+        {
+          "src": "avclub-2025",
+          "level": "#2",
+          "year": 2025,
+          "v": 85,
+          "as": "The Summer Hikaru Died",
+          "tmdbName": "The Summer Hikaru Died"
+        },
+        {
+          "src": "ann-2025",
+          "level": "#3",
+          "year": 2025,
+          "v": 85,
+          "as": "The Summer Hikaru Died",
+          "tmdbName": "The Summer Hikaru Died"
+        }
+      ]
+    },
+    "tv:281058": {
+      "title": "사일런트 위치 침묵의 마녀의 비밀",
+      "orig": "サイレント・ウィッチ 沈黙の魔女の隠しごと",
+      "year": 2025,
+      "value": 76,
+      "honors": [
+        {
+          "src": "avclub-2025",
+          "level": "mention",
+          "year": 2025,
+          "v": 76,
+          "as": "Secrets Of The Silent Witch",
+          "tmdbName": "Secrets of the Silent Witch"
+        }
+      ]
+    },
+    "tv:288971": {
+      "title": "천막의 자두가르",
+      "orig": "天幕のジャードゥーガル",
+      "year": 2026,
+      "value": 85,
+      "honors": [
+        {
+          "src": "ann-2026",
+          "level": "#4",
+          "year": 2026,
+          "v": 85,
+          "as": "Jaadugar: A Witch in Mongolia",
+          "tmdbName": "Jaadugar: A Witch in Mongolia"
+        }
+      ]
+    },
+    "tv:295071": {
+      "title": "안녕, 라라",
+      "orig": "さよならララ",
+      "year": 2026,
+      "value": 88,
+      "honors": [
+        {
+          "src": "ann-2026",
+          "level": "#1",
+          "year": 2026,
+          "v": 88,
+          "as": "Goodbye, Lara",
+          "tmdbName": "Goodbye, Lara"
+        }
+      ]
+    },
+    "tv:297438": {
+      "title": "아카네 이야기",
+      "orig": "あかね噺",
+      "year": 2026,
+      "value": 82,
+      "honors": [
+        {
+          "src": "ann-2026",
+          "level": "#10",
+          "year": 2026,
+          "v": 82,
+          "as": "Akane-banashi",
+          "tmdbName": "Akane-Banashi"
+        }
+      ]
+    }
+  }
+}

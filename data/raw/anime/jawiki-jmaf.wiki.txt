@@ -1,0 +1,802 @@
+{{イベントインフォメーション
+|イベント名称=文化庁メディア芸術祭<br>アニメーション部門
+|種類=アニメーション賞
+|画像=
+|画像サイズ=
+|画像説明=
+|開催時期=
+|初回開催=[[1997年]]
+|最終開催=[[2022年]]
+|会場=[[東京都]]・[[国立新美術館]]
+|主催=文化庁メディア芸術祭実行委員会
+|共催=
+|後援=
+|協賛=
+|企画制作=
+|来場者数=
+|最寄駅=
+|URL=http://festival.j-mediaarts.jp/
+|特記事項=
+}}
+'''文化庁メディア芸術祭アニメーション部門'''（ぶんかちょうメディアげいじゅつさい アニメーションぶもん）は、日本の[[文化庁]]が主催する[[文化庁メディア芸術祭]]の一部門として1997年から2022年迄開催されていた[[アニメーション]]賞である。
+
+高い[[芸術性]]や創造性を持つ優れた作品を顕彰するとともに、受賞作品の展示・上映や、シンポジウム等の関連イベントを開催することを目的としている<ref name=kyodo07123>{{cite news|url=https://kyodonewsprwire.jp/release/201707123635|title=［第21回］文化庁メディア芸術祭 8月1日（火）より作品募集をスタートします。|newspaper=共同通信PRワイヤー|date=2017-08-01|accessdate=2017-09-02}}</ref>。
+
+過去1年間の間に完成または公開された作品を対象に、プロ・アマチュア・自主制作・商業作品を問わず、世界中から作品を公募<ref name=kyodo07123/>。劇場アニメーション・短編アニメーション・テレビアニメーション・オリジナルビデオアニメーションなど、アニメーションであれば垣根なく審査され、大賞・優秀賞・新人賞・審査委員会推薦作品が授与される<ref name=kyodo07123/>。
+
+2002年までは[[文化庁メディア芸術祭マンガ部門]]と同一審査員にて審査されていたが、それ以後はアニメーション専門の審査員が置かれ、独自に審査されている。
+
+2015年度のアニメーション部門応募総数は、世界各国より計823作品<ref>{{Cite web|和書|publisher=映画.com|url=https://eiga.com/news/20151213/2/|title=文化庁メディア芸術祭、アニメ大賞は仏短編|accessdate=2017-09-02}}</ref>。
+
+[[2022年]][[8月24日]]、今年度は作品募集を行わないと公式ウェブサイトで発表し<ref>[https://j-mediaarts.jp/news/r4/ 令和４年度文化庁メディア芸術祭について] - 文化庁メディア芸術祭（2022年8月24日）2022年8月25日閲覧。</ref>、これについて[[朝日新聞]]は文化庁への取材を元に、「役割を終えた」として第25回をもって文化庁メディア芸術祭は終了と報じた<ref>{{Cite news |和書 |url=https://www.asahi.com/articles/ASQ8S6VTBQ8SUCVL03C.html |title=文化庁メディア芸術祭、終了へ　今年度の作品募集せず「役割終えた」 |newspaper=朝日新聞 |date=2022-08-24 |accessdate=2024-11-14}}</ref>。
+
+== 大賞・優秀賞 ==
+{{Color box|#FAEB86|'''大賞受賞作'''}}と 優秀賞受賞作 の一覧。
+{| class="wikitable" style="font-size: small"
+!回
+!年度
+!作品名（監督名）
+!分類
+|-
+!rowspan="6" | 1
+!rowspan="6" | 1997
+|- style="background:#FAEB86"
+|'''[[もののけ姫]]（[[宮崎駿]]）'''
+|劇場アニメーション
+|-
+| [[ニャッキ|プチプチアニメ～ニャッキ～]]（[[伊藤有壱]]）
+|テレビアニメーション
+|-
+| [[どんぐりの家]]（[[安濃高志]]）
+|劇場アニメーション
+|-
+| THE BUGS（[[又吉浩]]）
+|短編アニメーション
+|-
+| [[新世紀エヴァンゲリオン]]（[[庵野秀明]]）
+|テレビアニメーション
+|-
+!rowspan="6" | 2
+!rowspan="6" | 1998
+|- style="background:#FAEB86"
+| '''[[クジラの跳躍]]（[[たむらしげる]]）'''
+|短編アニメーション
+|-
+| [[ドラえもん のび太の南海大冒険]]（[[芝山努]]）
+|劇場アニメーション
+|-
+| 快動力 REAL（[[保田克史]]）
+|短編アニメーション
+|-
+| [[serial experiments lain]]（[[中村隆太郎]]）
+|テレビアニメーション
+|-
+| believe in it（[[米正万也]]）
+|短編アニメーション
+|-
+!rowspan="6" | 3
+!rowspan="6" | 1999
+|- style="background:#FAEB86"
+| '''[[老人と海]]（[[アレクサンドル・ペトロフ (アニメーター)|アレクサンドル・ペトロフ]]）'''
+|短編アニメーション
+|-
+| [[ホーホケキョ となりの山田くん]]（[[高畑勲]]）
+|劇場アニメーション
+|-
+| 上京物語（[[古川タク]]）
+|短編アニメーション
+|-
+| [[おじゃる丸|おじゃる丸２]]（[[大地丙太郎]]）
+|テレビアニメーション
+|-
+| 月の夜の話（堀剛史）
+|短編アニメーション
+|-
+!rowspan="6" | 4
+!rowspan="6" | 2000
+|- style="background:#FAEB86"
+| '''[[BLOOD THE LAST VAMPIRE]]（[[北久保弘之]]）'''
+|劇場アニメーション
+|-
+| [[陽だまりの樹#アニメ|陽だまりの樹]]（[[杉井ギサブロー]]）
+|テレビアニメーション
+|-
+| s.o.s（ALLARD Xavier/HA Guillaume）
+|短編アニメーション
+|-
+| [[たれぱんだ|たれぱんだ オリジナル・ビデオ・アニメーション]]（宇井孝司）
+|オリジナルビデオアニメーション
+|-
+| Luz（Jose Javier MARTINEZ）
+|短編アニメーション
+|-
+!rowspan="5" | 5
+!rowspan="5" | 2001
+|- style="background:#FAEB86"
+| '''[[千と千尋の神隠し]]（宮崎駿）'''
+|劇場アニメーション
+|-
+|- style="background:#FAEB86"
+| '''[[千年女優]]（[[今敏]]）'''
+|劇場アニメーション
+|-
+| [[ねこぢる草]]（[[佐藤竜雄]]）
+|オリジナルビデオアニメーション
+|-
+| [[睡蓮の人]]（[[村田朋泰]]）
+|短編アニメーション
+|-
+!rowspan="6" | 6
+!rowspan="6" | 2002
+|- style="background:#FAEB86"
+| '''[[クレヨンしんちゃん 嵐を呼ぶ アッパレ!戦国大合戦]]（[[原恵一]]）'''
+|劇場アニメーション
+|-
+| [[アベノ橋魔法☆商店街]]（[[山賀博之]]）
+|テレビアニメーション
+|-
+| [[猫の恩返し]]（[[森田宏幸]]）
+|劇場アニメーション
+|-
+| [[攻殻機動隊 STAND ALONE COMPLEX]]（[[神山健治]]）
+|テレビアニメーション
+|-
+| [[頭山]]（[[山村浩二]]）
+|短編アニメーション
+|-
+!rowspan="6" | 7
+!rowspan="6" | 2003
+|- style="background:#FAEB86"
+| '''[[連句アニメーション「冬の日」]]（[[川本喜八郎]]）'''
+|劇場アニメーション
+|-
+| [[東京ゴッドファーザーズ]]（今敏）
+|劇場アニメーション
+|-
+| [[こまねこ]]（[[合田経郎]]）
+|短編アニメーション
+|-
+| [[ガラクタ通りのステイン]]（[[増田龍治]]）
+|テレビアニメーション＆OVA
+|-
+| FRANK（[[布山タルト]]）
+|短編アニメーション
+|-
+!rowspan="6" | 8
+!rowspan="6" | 2004
+|- style="background:#FAEB86"
+| '''[[マインド・ゲーム (映画)|マインド・ゲーム]]（[[湯浅政明]]）'''
+|劇場アニメーション
+|-
+| [[ハウルの動く城]]（宮崎駿）
+|劇場アニメーション
+|-
+| [[ACIDMAN|ACIDMAN short film「彩-SAI-(前編) / 廻る、巡る、その核へ」]]（[[西郡勲]]）
+|短編アニメーション
+|-
+| [[まかせてイルか!]]（大地丙太郎）
+|オリジナルビデオアニメーション
+|-
+| BIRTHDAY BOY（Sejong PARK）
+|短編アニメーション
+|-
+!rowspan="6" | 9
+!rowspan="6" | 2005
+|- style="background:#FAEB86"
+| '''浮楼（榊原澄人）'''
+|短編アニメーション
+|-
+| [[死者の書 (折口信夫)|死者の書]]（川本喜八郎）
+|劇場アニメーション
+|-
+| flowery（橋本大佑）
+|短編アニメーション
+|-
+| [[かみちゅ!]]（[[舛成孝二]]）
+|テレビアニメーション
+|-
+| 年をとった鰐（山村浩二）
+|短編アニメーション
+|-
+!rowspan="6" | 10
+!rowspan="6" | 2006
+|- style="background:#FAEB86"
+| '''[[時をかける少女 (2006年の映画)|時をかける少女]]（[[細田守]]）'''
+|劇場アニメーション
+|-
+| おはなしの花（久保亜美香/井上精太）
+|短編アニメーション
+|-
+| [[春のめざめ]]（[[アレクサンドル・ペトロフ (アニメーター)|アレクサンドル・ペトロフ]]）
+|短編アニメーション
+|-
+| [[スキマの国のポルタ]]（[[和田敏克]]）
+|短編アニメーション
+|-
+| ピカピカ（モンノカヅエ＋ナガタタケシ）
+|短編アニメーション
+|-
+!rowspan="6" | 11
+!rowspan="6" | 2007
+|- style="background:#FAEB86"
+| '''[[河童のクゥと夏休み]]（原恵一）'''
+|劇場アニメーション
+|-
+| [[うっかりペネロペ]]（[[高木淳]]）
+|テレビアニメーション
+|-
+| [[電脳コイル]]（[[磯光雄]]）
+|テレビアニメーション
+|-
+| [[天元突破グレンラガン]]（[[今石洋之]]）
+|テレビアニメーション
+|-
+| [[カフカ 田舎医者]]（山村浩二）
+|短編アニメーション
+|-
+!rowspan="6" | 12
+!rowspan="6" | 2008
+|- style="background:#FAEB86"
+| '''[[つみきのいえ]]（[[加藤久仁生]]）'''
+|短編アニメーション
+|-
+| [[カイバ]]（湯浅政明）
+|テレビアニメーション
+|-
+| KUDAN（木村卓）
+|短編アニメーション
+|-
+| DREAMS（荒井知恵）
+|短編アニメーション
+|-
+| こどもの形而上学（山村浩二）
+|短編アニメーション
+|-
+!rowspan="6" | 13
+!rowspan="6" | 2009
+|- style="background:#FAEB86"
+| '''[[サマーウォーズ]]（細田守）'''
+|劇場アニメーション
+|-
+| [[屋根裏のポムネンカ]]（イジィ・バルタ）
+|劇場アニメーション
+|-
+| The Cable Car（Claudius GENTINETTA/Frank BRAUN）
+|短編アニメーション
+|-
+| [[東京マグニチュード8.0]]（[[橘正紀]]）
+|テレビアニメーション
+|-
+| 電信柱エレミの恋（中田秀人）
+|短編アニメーション
+|-
+!rowspan="6" | 14
+!rowspan="6" | 2010
+|- style="background:#FAEB86"
+| '''[[四畳半神話大系#テレビアニメ|四畳半神話大系]]（湯浅政明）'''
+|テレビアニメーション
+|-
+| [[カラフル (2010年の映画)|カラフル]]（原恵一）
+|劇場アニメーション
+|-
+| [[フミコの告白]]（[[石田祐康]]）
+|短編アニメーション
+|-
+| [[マイマイ新子と千年の魔法]]（[[片渕須直]]）
+|劇場アニメーション
+|-
+| わからないブタ（和田淳）
+|短編アニメーション
+|-
+!rowspan="6" | 15
+!rowspan="6" | 2011
+|- style="background:#FAEB86"
+| '''[[魔法少女まどか☆マギカ]]（[[新房昭之]]）'''
+|テレビアニメーション
+|-
+| [[鬼神伝]]（[[川崎博嗣]]）
+|劇場アニメーション
+|-
+| [[ももへの手紙]]（[[沖浦啓之]]）
+|劇場アニメーション
+|-
+| マイブリッジの糸（山村浩二）
+|短編アニメーション
+|-
+| Folksong&Ballads（Mathieu VERNERIE/Pauline DEFACHELLES/Rémy PAUL）
+|短編アニメーション
+|-
+!rowspan="6" | 16
+!rowspan="6" | 2012
+|- style="background:#FAEB86"
+| '''[[SHORT PEACE#火要鎮|火要鎮]]（[[大友克洋]]）'''
+|短編アニメーション
+|-
+| [[アシュラ (漫画)|アシュラ]]（[[さとうけいいち]]）
+|劇場アニメーション
+|-
+| [[おおかみこどもの雨と雪]]（細田守）
+|劇場アニメーション
+|-
+| [[グスコーブドリの伝記]]（杉井ギサブロー）
+|劇場アニメーション
+|-
+| グレートラビット（和田淳）
+|短編アニメーション
+|-
+!rowspan="6" | 17
+!rowspan="6" | 2013
+|- style="background:#FAEB86"
+| '''はちみつ色のユン（ユン/ローラン・ボアロー）'''
+|ドキュメンタリーアニメーション
+|-
+| [[有頂天家族]]（吉原正行）
+|テレビアニメーション
+|-
+| ゴールデンタイム（[[稲葉卓也]]）
+|短編アニメーション
+|-
+| [[サカサマのパテマ]]（[[吉浦康裕]]）
+|劇場アニメーション
+|-
+| [[ヱヴァンゲリヲン新劇場版:Q]]（庵野秀明）
+|劇場アニメーション
+|-
+!rowspan="6" | 18
+!rowspan="6" | 2014
+|- style="background:#FAEB86"
+| '''The Wound（アンナ・ブダノヴァ）'''
+|短編アニメーション
+|-
+| [[クレヨンしんちゃん ガチンコ!逆襲のロボとーちゃん]]（[[髙橋渉]]）
+|劇場アニメーション
+|-
+| [[ジョバンニの島]]（[[西久保瑞穂]]）
+|劇場アニメーション
+|-
+| PADRE（Santiago 'Bou' GRASSO）
+|短編アニメーション
+|-
+| The Sense of touch（Jean-Charles MBOTTI MALOLO）
+|短編アニメーション
+|-
+!rowspan="6" | 19
+!rowspan="6" | 2015
+|- style="background:#FAEB86"
+| '''Rhizome（ボリス・ラベ）'''
+|短編アニメーション
+|-
+| [[花とアリス#花とアリス殺人事件|花とアリス殺人事件]]（[[岩井俊二]]）
+|劇場アニメーション
+|-
+| Isand (The Master)（リホ・ウント）
+|短編アニメーション
+|-
+| My Home（グエン・フン・マイ）
+|短編アニメーション
+|-
+| Yul and the Snake（ガブリエル・アレル）
+|短編アニメーション
+|-
+!rowspan="6" | 20
+!rowspan="6" | 2017
+|- style="background:#FAEB86"
+| '''[[君の名は。]]（[[新海誠]]）'''
+|劇場アニメーション
+|-
+| [[映画 聲の形]]（[[山田尚子]]）
+|劇場アニメーション
+|-
+| 父を探して（アレ・アブレウ）
+|劇場アニメーション
+|-
+| A Love Story（Anushka Kishani NAANAYAKKARA）
+|短編アニメーション
+|-
+| Among the black waves（アンナ・ブダノヴァ）
+|短編アニメーション
+|-
+!rowspan="6" | 21
+!rowspan="6" | 2018
+|- style="background:#FAEB86"
+| '''[[この世界の片隅に (映画)|この世界の片隅に]]（[[片渕須直]]）'''
+|劇場アニメーション
+|- style="background:#FAEB86"
+| '''[[夜明け告げるルーのうた]]（湯浅政明）'''
+|劇場アニメーション
+|-
+| ハルモニア feat. Makoto（大谷たらふ）
+|短編アニメーション
+|-
+| COCOLORS（『COCOLORS』制作チーム）
+|オリジナルビデオアニメーション
+|-
+| Negative Space（KUWAHATA Ru/Max PORTER）
+|短編アニメーション
+|-
+!rowspan="6" | 22 
+!rowspan="6" | 2019
+|- style="background:#FAEB86"
+| '''La Chute（Boris LABBÉ）'''
+|短編アニメーション
+|- 
+| {{仮リンク|大人のためのグリム童話 手をなくした少女|en|The Girl Without Hands (film)}}（{{仮リンク|セバスチャン・ローデンバック|fr|Sébastien Laudenbach}}）
+|劇場アニメーション
+|-
+| [[ひそねとまそたん]]（[[樋口真嗣]]）
+|テレビアニメーション
+|-
+| [[ペンギン・ハイウェイ#アニメ映画|ペンギン・ハイウェイ]]（石田祐康）
+|劇場アニメーション
+|-
+| [[若おかみは小学生! (映画)|若おかみは小学生!]]（[[高坂希太郎]]）
+|劇場アニメーション
+|-
+!rowspan="6" | 23 
+!rowspan="6" | 2020
+|- style="background:#FAEB86"
+|''' [[海獣の子供#劇場アニメ|海獣の子供]]（[[渡辺歩]]）'''
+|劇場アニメーション
+|-
+| ある日本の絵描き少年（[[川尻将由]]）
+|短編アニメーション
+|-
+| [[ごん狐|ごん]]（八代健志）
+|劇場アニメーション
+|-
+| [[ロング・ウェイ・ノース 地球のてっぺん]]（{{仮リンク|レミ・シャイエ|fr|Rémi Chayé}}）
+|劇場アニメーション
+|-
+| Nettle Head（Paul E・CABON）
+|短編アニメーション
+|-
+!rowspan="6" | 24 
+!rowspan="6" | 2021
+|- style="background:#FAEB86"
+|''' [[映像研には手を出すな!#テレビアニメ|映像研には手を出すな!]]（湯浅政明）'''
+|テレビアニメーション
+|-
+| [[劇場版 ヴァイオレット・エヴァーガーデン]]（[[石立太一]]）
+|劇場アニメーション
+|-
+| [[泣きたい私は猫をかぶる]]（[[佐藤順一]]・柴山智隆）
+|劇場アニメーション
+|-
+| [[マロナの幻想的な物語り]]（{{仮リンク|アンカ・ダミアン|fr|Anca Damian}}）
+|劇場アニメーション
+|-
+| Grey to Green（Marcos SÁNCHEZ）
+|ミュージックビデオ
+|-
+!rowspan="6" | 25
+!rowspan="6" | 2022
+|- style="background:#FAEB86"
+|''' The Fourth Wall（Mahboobeh KALAEE）'''
+|短編アニメーション
+|-
+| 幾多の北（山村浩二）
+|劇場アニメーション
+|-
+| [[漁港の肉子ちゃん#アニメ映画|漁港の肉子ちゃん]]（[[明石家さんま]]・渡辺歩）
+|劇場アニメーション
+|-
+| Letter to a Pig（Tal KANTOL）
+|短編アニメーション
+|-
+| [[Sonny Boy]]（[[夏目真悟]]）
+|テレビアニメーション
+|}
+
+== 新人賞 ==
+第6回より「奨励賞」の名称で創設。第15回より「新人賞」へ切り替わり、受賞枠が拡大された。
+{| class="wikitable" style="font-size: small"
+!回
+!年度
+!作品名（監督名）
+!分類
+|-
+!6
+!2002
+|電車かもしれない（[[近藤聡乃]]）
+|短編アニメーション
+|-
+!7
+!2003
+|星の子（小山内久美子）
+|短編アニメーション
+|-
+!8
+!2004
+|夢（[[新海岳人]]）
+|短編アニメーション
+|-
+!9
+!2005
+|seasons（藤田純平）
+|短編アニメーション
+|-
+!10
+!2006
+|La grua y la jirafa (The crane and the giraffe)（Vladimir BELLINI）
+|短編アニメーション
+|-
+!11
+!2007
+|ウシニチ（一瀬皓コ）
+|短編アニメーション
+|-
+!12
+!2008
+| ALGOL（岡本憲昭）
+|短編アニメーション
+|-
+!13
+!2009
+|アニマルダンス（大川原亮）
+|短編アニメーション
+|-
+!14
+!2010
+|The Wonder Hospital（Beomsik Shimbe SHIM）
+|短編アニメーション
+|-
+!rowspan="3" | 15
+!rowspan="3" | 2011
+|やさしいマーチ（[[植草航]]）
+|短編アニメーション
+|-
+|Rabenjunge（Andrea DEPPERT）
+|短編アニメーション
+|-
+|rain town（[[石田祐康]]）
+|短編アニメーション
+|-
+!rowspan="3" | 16
+!rowspan="3" | 2012
+|布団（[[水尻自子]]）
+|短編アニメーション
+|-
+|[[LUPIN the Third -峰不二子という女-]]（[[山本沙代]]）
+|テレビアニメーション
+|-
+|Oh Willy...（Emma De SWAEF/Marc James ROELS）
+|短編アニメーション
+|-
+!rowspan="3" | 17
+!rowspan="3" | 2013
+|ようこそぼくです選（姫田真武）
+|短編アニメーション
+|-
+|Airy Me（[[久野遥子]]）
+|短編アニメーション
+|-
+|WHILE THE CROW WEEPS ―カラスの涙―（鋤柄真希子/松村康平）
+|短編アニメーション
+|-
+!rowspan="3" | 18
+!rowspan="3" | 2014
+|コップの中の子牛（朱彦潼）
+|短編アニメーション
+|-
+|[[たまこまーけっと#劇場版|たまこラブストーリー]]（[[山田尚子]]）
+|劇場アニメーション
+|-
+|Man on the chair（JEONG Dahee）
+|短編アニメーション
+|-
+!rowspan="3" | 19
+!rowspan="3" | 2015
+|[[台風のノルダ]]（[[新井陽次郎]]）
+|劇場アニメーション
+|-
+|Chulyen, a Crow's tale（Agnès PATRON/Cerise LOPEZ）
+|短編アニメーション
+|-
+|Deux Amis (Two Friends)（ナターリア・チェルニェソヴァ）
+|短編アニメーション
+|-
+!rowspan="3" | 20
+!rowspan="3" | 2017
+|ムーム（[[堤大介]]/ロバート・コンドウ）
+|短編アニメーション
+|-
+|I Have Draemed Of You So Much（エマ・ヴァカレロバ）
+|短編アニメーション
+|-
+|Rebellious（Arturo "Vonno" AMBRIZ/Roy AMBRIZ）
+|短編アニメーション
+|-
+!rowspan="3" | 21
+!rowspan="3" | 2018
+|[[舟を編む]]（[[黒柳トシマサ]]）
+|テレビアニメーション
+|-
+|The First Thunder（Anastasia MELIKHOVA）
+|短編アニメーション
+|-
+| Yin（Nicolas FONG）
+|短編アニメーション
+|-
+|-
+!rowspan="3" | 22
+!rowspan="3" | 2019
+|[[ちいさな英雄-カニとタマゴと透明人間-|透明人間]]（[[山下明彦]]）
+|短編アニメーション
+|-
+|Am I a Wolf?（Amir Houshang MOEIN）
+|短編アニメーション
+|-
+| The Little Ship（Anastasia MAKHLINA）
+|短編アニメーション
+|-
+|-
+!rowspan="3" | 23
+!rowspan="3" | 2020
+|向かうネズミ（築地のはら）
+|短編アニメーション
+|-
+|浴場の象（CHENG Jialin)
+|短編アニメーション
+|-
+| Daughter（Daria KASHCHEEBA）
+|短編アニメーション
+|-
+|-
+!rowspan="3" | 24
+!rowspan="3" | 2021
+|海辺の男（森重光／小笹大介）
+|短編アニメーション
+|-
+|かたのあと（ふるかわはらももか)
+|短編アニメーション
+|-
+| À la mer poussière（Héloïse FERLAY）
+|短編アニメーション
+|-
+|-
+!rowspan="3" | 25
+!rowspan="3" | 2022
+|[[オッドタクシー]]（[[此元和津也]]／木下麦）
+|テレビアニメーション
+|-
+|骨噛み（矢野ほなみ)
+|短編アニメーション
+|-
+| Yallah!（Nayla NASSAR / Edouard PITULA / Renaud DE SAINT ALBIN / Cécile ADANT / Anaïs SASSATELLI）
+|短編アニメーション
+|-
+|}
+
+== ソーシャル・インパクト賞 ==
+*'''第23回'''
+** [[天気の子]]（新海誠）
+***劇場アニメーション
+*'''第24回'''
+** [[ハゼ馳せる果てるまで]]（[[Waboku]]）
+***ミュージックビデオ
+*'''第25回'''
+**[[PUI PUI モルカー]]（見里朝希）
+***テレビアニメーション
+
+== 審査委員会推薦作品 ==
+
+=== 第8回（2004年） ===
+* 長編（劇場公開、TV、OVA）
+**[[アップルシード#映画|アップルシード]]、[[イノセンス]]、[[お伽草子 (アニメ)|お伽草子]]、[[サムライチャンプルー]]、[[スチームボーイ]]、[[鉄人28号 (2004年版アニメ)|鉄人28号]]、[[劇場版 NARUTO -ナルト- 大活劇!雪姫忍法帖だってばよ!!]]、[[鋼の錬金術師 (アニメ)|鋼の錬金術師]]、[[妄想代理人]]
+* 短編
+**LIMB-O-XTREME、My Grandpa、PGi-13、RYAN、trainsurfer、カクレンボ、神谷通信、元祖マジックサーカス、キットウォーク、陽だまりの詩、ループ プール
+
+=== 第9回（2005年） ===
+* 長編（劇場公開、TV、OVA）
+** [[機動戦士Ζガンダム|機動戦士Ζガンダム ―星を継ぐ者―]]、[[雲のむこう、約束の場所]]、[[劇場版 鋼の錬金術師 シャンバラを征く者]]、[[BLOOD+]]、[[SPEEDGRAPHER]]、[[攻殻機動隊 STAND ALONE COMPLEX|攻殻機動隊 STAND ALONE COMPLEX The Laughing Man]]、[[交響詩篇エウレカセブン]]、[[最終兵器彼女 Another love song]]、[[タイドライン・ブルー]]、[[ハチミツとクローバー]]、[[フタコイ オルタナティブ]]、[[舞-HiME]]、[[増田こうすけ劇場 ギャグマンガ日和]]
+* 短編
+** Birds、CALM、Fallen Art、GAKI 琵琶法師、Vaudeville、愛の部屋、或る旅人の日記 赤い実、あるひとつの方向性、[[ジャム・ザ・ハウスネイル]]、診察室、鳥獣剣士―第一幕―、ドロップ、[[ビップとバップ]]、[[惑星大怪獣ネガドン]]、私の家
+
+=== 第10回（2006年） ===
+* 長編（劇場公開、TV、OVA）
+** TOKYO LOOP、[[こまねこ|こま撮りえいが こまねこ]]、[[超劇場版ケロロ軍曹]]、[[ブレイブ ストーリー]]、[[まじめにふまじめ かいけつゾロリ なぞのお宝大さくせん]]、[[オーバン・スターレーサーズ|OBAN, STAR-RACERS]]、[[竹山先生?|犬紙]]、[[結界師 (アニメ)|結界師]]、[[ケモノヅメ]]、現代畸聞録 怪異物語、[[攻殻機動隊 STAND ALONE COMPLEX Solid State Society]]、[[シルクロード少年 ユート]]、[[涼宮ハルヒの憂鬱 (アニメ)|涼宮ハルヒの憂鬱]]、[[蒼穹のファフナー RIGHT OF LEFT]]、つゆのひとしずく～植田正治の写真世界を彷徨う～、[[トップをねらえ2!]]、[[幕末機関説いろはにほへと]]、[[蟲師]]、[[無敵看板娘]]
+* 短編
+** ( a long day of ) Mr. Calpaccio、dropくん、FRANK'S FEAST、[[NHKみんなのうた]]「[[グラスホッパー物語]]」、R、Step by step (Petit a petit)、あか あお ふたりで、雨、[[ウサビッチ]]、雲散霧消、[[スキマスイッチ]] PV “アカツキの詩”、鈴の名は、電信柱のお母さん、トキヲの兄弟、利根川フランケン、モグラのみた夢、レッツゴー番長デッドオアアライブ完全版
+
+=== 第11回（2007年） ===
+* 長編（劇場公開、TV、OVA）
+** [[Genius Party]]、[[ピアノの森]]、[[DARKER THAN BLACK -黒の契約者-]]、[[おじゃる丸|おじゃる丸 満月ロード危機一髪～タマにはマロも大冒険～]]、[[コードギアス 反逆のルルーシュ]]、[[守り人シリーズ|精霊の守り人]]、[[もやしもん]]、[[やさいのようせい N.Y.SALAD]]、[[FREEDOM-PROJECT|FREEDOM5]]、[[攻殻機動隊 STAND ALONE COMPLEX Solid State Society]]、[[赤色エレジー]]
+* 短編
+** 49、Birthday、BLOCKMAN、BONEHEADS、Burning Safari、HOW TO COOK BREAKFAST?、LOST UTOPIA、Love Rollercoaster、THE CLOCKWORK CITY、[[アニ*クリ15|アニ＊クリ15]]「宇宙人襲来 ヒロシの場合」、[[王さまものがたり]]、雲の人 雨の人、黒こぐまと森のせんろ、[[Copet]]、早春の最後の雪、蒲公英の姉、ピカピカ 2007、放課後、エメラルド、放課後MIDNIGHT
+
+=== 第12回（2008年） ===
+* 長編（劇場公開、TV、OVA）
+** [[空の境界|劇場版　空の境界　俯瞰風景]]、[[スカイ・クロラ The Sky Crawlers]]、[[コードギアス 反逆のルルーシュ |コードギアス 反逆のルルーシュ R2]]、[[さよなら絶望先生 (アニメ)|さよなら絶望先生]]、[[ステファン (人形アニメ) |ステファンの恩返し]]、[[ストライクウィッチーズ]]、[[ソウルイーター]]、[[鉄腕バーディー DECODE]]、[[東京マーブルチョコレート]]、[[のらみみ]]、[[墓場鬼太郎 (テレビアニメ)|墓場鬼太郎]]、[[ヘルズ・エンジェルス]]、[[みなみけ]]、[[やさいのようせい|やさいのようせい第5話「ピアノがいなくなっちゃった」]]
+* 短編
+** BUILDINGS、CHRISTIAN BAUER-Tree of Life、DEVOUR DINNER、Omstart、shift、Syscapes # Interlude、swimming、[[王さまものがたり|王さまものがたり3]]、オーケストラ、ギンガムチェックの小鳥、校長先生とクジラ、コルネリス、スケッチブック―華屋八兵衛 ノ巻、忠告、[[ニャッキ|プチプチアニメ～ニャッキ～]] ふみきり、パンク直し、福来町、トンネル路地の男
+
+=== 第13回（2009年） ===
+* 長編（劇場公開、TV、OVA）
+** [[ホッタラケの島 〜遥と魔法の鏡〜]]、[[CANAAN]]、[[2001夜物語#TO|TO]]、[[青い花 (漫画)|青い花]]、[[グイン・サーガ (テレビアニメ)|グイン・サーガ]]、[[スケアクロウマン]]、[[とらドラ!]]、[[ねぎぼうずのあさたろう]]、[[のだめカンタービレ 巴里編]]、[[東のエデン]]、[[亡念のザムド]]
+* 短編
+** Coal Story、Deadline、FORESTRY、HAND SOAP、Lizard Planet、METROPOLIS、No corras tanto (Take it easy)、Organic、The Fitting Dance、URS、鬼警部アンパン、家族デッキ、川旅行、[[センコロール]]、ひとりだけの部屋、フォレスタン、忘却星の公式、向ヶ丘千里はただ見つめていたのだった、虫歯鉄道 -Cavity Express-、目覚め、[[フジログ]]
+
+=== 第14回（2010年） ===
+* 長編（劇場公開、TV、OVA）
+** [[イヴの時間]] 劇場版、[[宇宙ショーへようこそ]]、[[劇場版マクロスF|劇場版マクロスF〜イツワリノウタヒメ〜]]、[[涼宮ハルヒの消失 (映画)|涼宮ハルヒの消失]]、[[チェブラーシカ]]、緑子／MIDORI-KO、[[Angel Beats!]]、[[荒川アンダー ザ ブリッジ]]、[[装甲騎兵ボトムズ 孤影再び]]
+* 短編
+** 8 bits、CITY、DUST KID、farm music、Googuri Googuri、hezarfen、NHK [[星新一ショートショート]]「午後の恐竜」、Sleep、telegraphics、TWO TEA TWO、海からの使者、強迫的な秩序についてのカエル、くちゃお、こまねこのクリスマス -迷子になったプレゼント-、魚に似た唄、ちいさな恋人
+
+=== 第15回（2011年） ===
+* 長編（劇場公開、TV、OVA）
+** [[おまえうまそうだな]] 劇場版、[[あの日見た花の名前を僕達はまだ知らない。]]、[[花咲くいろは]]、[[輪るピングドラム]]、[[パンティ&ストッキングwithガーターベルト]]、[[STEINS;GATE]]、[[TIGER & BUNNY]]
+* 短編
+** アイデアが捕まらない。、ぐりうむ、これくらいで歌う、ちいさなあなたへ～Someday～、ホリデイ、約束、ようこそぼくです、Animation Hotline、BONNIE、Das Haus、Garden、Helsingin kesä、Herr Hoppe und der Atommüll、many go round、MODERN NO.2、Omerta、PULG,THe NeW WORLD、Romance、Scripta volant、SPOTS SPOTS
+
+=== 第16回（2012年） ===
+* 長編（劇場公開、TV、OVA）
+** [[坂道のアポロン]]、[[つり球]]、[[虹色ほたる 〜永遠の夏休み〜]]、[[伏 鉄砲娘の捕物帳]]、[[friends もののけ島のナキ]]、[[ベルセルク (漫画)|ベルセルク 黄金時代篇Ⅱ ドルドレイ攻略]]、[[放課後ミッドナイターズ]]、[[gdgd妖精s]]
+* 短編
+** 感傷の沈殿、くつした、櫻本箒製作所、就活狂想曲、[[SHORT PEACE|九十九]]、ニュ～東京音頭、ハーバーテイル、ぼくもくま、まつすぐな道でさみしい、夕化粧、ヨナルレ Moment to Moment、awaiting、crazy for it、Grain Coupon、KiyaKiya、Love Games、NO RAIN NO RAINBOW、Nyosha、The Sardine Tin、108 prayer beads
+
+=== 第17回（2013年） ===
+*  [[青の祓魔師 (アニメ)|「青の祓魔師」劇場版]]、ウィリー・ウィンキー、[[エウレカセブンAO]]、かまくら、[[くまのがっこう|がんばれ！ルルロロ]]、[[キックハート]]、[[あの日見た花の名前を僕達はまだ知らない。|劇場版 あの日見た花の名前を僕達はまだ知らない。]]、[[攻殻機動隊 ARISE|攻殻機動隊ARISE border:1 Ghost Pain]]、古事記　日向篇、[[言の葉の庭]]、寫眞館、[[ちいさいおやじ日記|ちいさなおじさん]]、[[陽なたのアオシグレ]]、[[ベルセルク (漫画)|ベルセルク 黄金時代篇Ⅲ 降臨]]、みゃくみゃく -Drops of Life-、やますき やまざき、夜ごはんの時刻、[[AKB0048|AKB0048 next stage]]、Anomalies、Bird Shit、Communicating Vessels、GrandFather、Ici, là et partout、Mahjong、MAZE KING、NUNUI、ONE AND THREE FOUR、Premier Automne、Professor Kliq - Wire & Flashing Lights、Semáforo、Tears For Narcissus、WONDER
+
+=== 第18回（2014年） ===
+* 長編（劇場公開、TV、OVA）
+**[[キルラキル]]、[[残響のテロル]]、[[ピンポン_(漫画)|ピンポン]]、[[蟲師|蟲師 続章]]、[[ブルー 初めての空へ]]、[[STAND BY ME ドラえもん]]、The Stressful Adventures of Boxhead & Roundhead
+* 短編
+**想い雲、境界線、[[森の伝説|森の伝説 第二楽章]]、Between Times、Blue Eyes - in HARBOR TALE -、Boles、Canis、Decorations、Goodbye Rabbit, Hop Hop、Poker、Portrait、Rainy Days、Something Important、The Swallow、Waiter、Zepo
+
+=== 第19回（2015年） ===
+* 長編（劇場公開、TV、OVA）
+**[[心が叫びたがってるんだ。]]、[[百日紅 (漫画)|百日紅 ～Miss HOKUSAI～]]、[[バケモノの子]]、[[SHIROBAKO]]
+* 短編
+**息ができない、ズドラーストヴィチェ！、ディス イズ マイ ハウス、何も見なくていい、Benches No. 0458、Chhaya、Eclipse、Erlking、Isle of Seals、Isola del Giglio、Levitation、Meada、My Grandfather was a cherry tree、Ruben Leaves、Sea Child、SIGNUM、Sonambulo、The Guardian、The Poem
+
+=== 第20回（2017年） ===
+* 長編（劇場公開、TV、OVA）
+**[[終物語]]、[[劇場版 響け!ユーフォニアム〜北宇治高校吹奏楽部へようこそ〜]]、[[甲鉄城のカバネリ]]、ちえりとチェリー、[[僕だけがいない街]]、[[モブサイコ100]]、Somalia94 - The Ilaria Alpi affair
+* 短編
+**愛のかかと、[[若手アニメーター育成プロジェクト|風の又三郎]]、サティの「パラード」、青春おじいさん、眠れない夜の月、みつあみの神様、Decorado、FEED、For you、Ghost Cell、In Other Words、Jungle Taxi、Kukuschka、Light Sight、L'CEil du Cyclone、oldman youngman、Peripheria、Slowly Rising、THE EMPTY、The Unnatural、Ticking Away、Ughh ugh、Waiting For the New Year、Way of Giants
+
+=== 第21回（2018年） ===
+* 長編（劇場公開、TV、OVA）
+**カラフル忍者いろまき、[[きみの声をとどけたい]]、[[劇場版 響け!ユーフォニアム〜届けたいメロディ〜]]、[[メイドインアビス (アニメ)|メイドインアビス]]、[[夜は短し歩けよ乙女]]、[[BLAME!]]、JUNK HEAD
+* 短編
+**さらば銀河系、ノーマン・ザ・スノーマン～流れ星のふる夜に～、And The Moon Stands Still、AU REVOIR BALTHAZAR、Candy.zip、Corp.、EPIQUE ET PIQUE、Extrapolate、From the same thread、Gokurosama、Hezar Afsan、HYBRIDS、Nachtstück、O Matko!、Perfect Town、RAINBOW、Running Lights、Sore Eyes for Infinity、The room the past lives、To Build a Fire、Toutes les poupées ne pleurent pas、Ugly
+
+=== 第22回（2019年） ===
+* 長編（劇場公開、TV、OVA、ストリーミング動画）
+**[[宇宙よりも遠い場所]]、[[君の膵臓をたべたい#アニメ映画|劇場アニメ「君の膵臓をたべたい」]]、[[未来のミライ]]、[[リズと青い鳥]]、[[B：The Beginning]]、[[DEVILMAN crybaby]]
+* 短編
+**ケアンの首達、[[ちいさな英雄-カニとタマゴと透明人間-#サムライエッグ|サムライエッグ]]、マイリトルゴート、モフモフィクション、モリモリ島のモーグとペロル、A Fly in the Restaurant、Blue Flight、Carlotta’s Face、Circuit、Conception: Catie + Jen、Five minutes to sea、Honour、Le Mot、Love Me, Fear Me、MIMI、Mom’s Clothes、ねこのひ、Neuralism、Not Today、Somewhere Soft、Space Between Stars、THE LOST GARDEN、WATER IN THE CUP、32-Rbit
+
+=== 第23回（2020年） ===
+* 長編（劇場公開、TV、OVA）
+**[[きみと、波にのれたら]]、[[甲鉄城のカバネリ#甲鉄城のカバネリ 海門決戦|甲鉄城のカバネリ 海門決戦]]、[[絶望の怪物]]、[[空の青さを知る人よ]]、[[どろろ (2019年のアニメ)|どろろ]]、[[白蛇: 縁起]]、[[プロメア]]、[[ムタフカズ -MUTAFUKAZ-|ムタフカズ]]、[[羅小黒戦記 ぼくが選ぶ未来]]、[[BEASTARS#アニメ|BEASTARS]]、[[SSSS.GRIDMAN]]
+* 短編
+**きつね環世界、サイシュ～ワ、シャラボンボン、深海の虹、マイ・ラグジュアリー・ナイト、ゆめみのえ、ANGEL’S TRUMPET、Bear With Me、CASTLE、Hello, my dears、IHR、Listen Papa!、LOCOMOTOR、Lola the living potato、Mascot、Movements、Now 2、Orbit、Purpleboy、Silny niezalezny kosmos、Still Lives、Twinless、Winter in the Rainforest
+
+=== 第24回（2021年） ===
+*  長編（劇場公開、TV、ネット配信動画）
+**[[歌舞伎町シャーロック]]、[[日本沈没2020]]、[[無限の住人-IMMORTAL-]]、[[PSYCHO-PASS サイコパス 3 FIRST INSPECTOR]]
+* 短編（ミュージックビデオを含む）
+**クリープハイプ – 愛す、久々、[[マイエクササイズ]]、よんでよばれて、And Then The Bear、Anna, Cat-and-Mouse、Awkward、Beginning of the Light、Candela、Deviate、Fata Morgana、How I spent the summer…、How much does the cloud weigh?、Just a Guy、Latitude du printemps、LENNY MAKES SOME-THING – “TURN ME ON (feat.ARCX)”、Maji、Mela!、Migrants、Misery Loves Company、Naked、OASIS、PANDORA、PIANOMAN、Pop-up Research 2020、Tamou、The Master Piece、The Quiet、WhateverTree
+
+=== 第25回（2022年） ===
+*  長編（劇場公開、TV）
+**{{仮リンク|新しい街 ヴィル・ヌーヴ|en|Ville Neuve}}、{{仮リンク|カラミティ (アニメ)|label=カラミティ|en|Calamity, a Childhood of Martha Jane Cannary}}、[[機動戦士ガンダム 閃光のハサウェイ#劇場アニメ|機動戦士ガンダム 閃光のハサウェイ]]、[[劇場版「鬼滅の刃」無限列車編]]、[[少女☆歌劇 レヴュースタァライト (アニメ)#劇場版|劇場版 少女☆歌劇 レヴュースタァライト]]、[[サイダーのように言葉が湧き上がる]]、[[ジョゼと虎と魚たち#劇場アニメ|ジョゼと虎と魚たち]]、[[魔女見習いをさがして]]、[[オリンピア・キュクロス#テレビアニメ|別冊オリンピア・キュクロス]]、明るいほうへ
+* 短編（ミュージックビデオを含む）
+**暗く黒く、高野交差点、不安な体、プックラポッタと森の時間、ホッキョクグマすっごくひま、マンガガールズ、Black Slide、Have a Nice Dog!、I’m Late、KEMUKUJARA、Les larmes de la Seine、Lifeblood、Life’s a Bitch、Loop、Rabbit Hole、Restless Lovers、Snails’ Breakfast、Steakhouse、The Wind Whistles、Wayback、The Flood、45Rオフィシャルサイトアニメーション
+
+== 脚注 == 
+{{Reflist}}
+
+== 外部リンク ==
+* [http://j-mediaarts.jp/ 文化庁メディア芸術祭]
+
+{{文化庁メディア芸術祭アニメーション部門大賞}}
+{{DEFAULTSORT:ふんかちようめていあけいしゆつさいあにめしよんふもん}}
+[[Category:文化庁|めていあけいしゆつさいあにめしよんふもん]]
+[[Category:メディアアート]]
+[[Category:アニメの賞|終ふんかちようめていあけいしゆつさいあにめしよんふもん]]
+[[Category:1997年設立の賞]]
+[[Category:2022年終了のイベント]]
+[[Category:かつて存在した日本の賞]]
+[[Category:日本のアニメーション|終ふんかちようめていあけいしゆつさいあにめしよんふもん]]

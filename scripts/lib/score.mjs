@@ -3,6 +3,7 @@
 //  - Metacritic 메타스코어: 그대로
 //  - Rotten Tomatoes: 평론가 평균 평점(10점 만점)이 있으면 ×10.
 //    긍정 비율(%)만 있으면 0.6×% + 20 으로 낮춰 쓴다. 긍정 비율은 평균 평점보다 후하게 나오기 때문이다.
+//  - 애니메이션 평론 자료(ani): 애니메이션 시리즈에만 있다. 이미 100점 기준이다.
 // 있는 점수만 가중 평균한다. 하나도 없으면 null.
 //
 // 근거 보정: 기준 점수(prior, 70)를 priorWeight 만큼 섞는다. 점수 출처가 하나뿐인 작품이
@@ -14,7 +15,9 @@
 //  - 이동진 별 4개: 메타크리틱 88 이상
 //  - 이동진 별 3개 반 이하: 제외
 //  - 이동진 평가 없음(시리즈 포함): 메타크리틱 88 이상이면서 로튼토마토 90% 이상
+//  - 애니메이션 시리즈: 애니메이션 평론 자료의 환산값이 minAnime 이상 (대상 수상작이나, 여러 곳에서 함께 꼽힌 작품)
 export function isMustWatch(c, m) {
+  if (c.ani != null && m.minAnime != null && c.ani >= m.minAnime) return true;
   if (c.ldj != null) {
     if (c.ldj >= 5) return true;
     if (c.ldj >= 4.5) return c.mc != null ? c.mc >= m.ldjHighMinMc : c.rt != null ? c.rt >= m.ldjHighMinRt : true;
@@ -30,6 +33,8 @@ export function criticScore(c, weights, prior = 70, priorWeight = 0) {
   if (c.mc != null) parts.push([c.mc, weights.metacritic]);
   if (c.rtAvg != null) parts.push([c.rtAvg * 10, weights.rottenTomatoes]);
   else if (c.rt != null) parts.push([0.6 * c.rt + 20, weights.rottenTomatoes]);
+  // 애니메이션 시리즈의 심사위원 상·평론 매체 베스트 목록을 100점으로 바꾼 값 (scripts/build-anime.mjs)
+  if (c.ani != null) parts.push([c.ani, weights.animeCritic]);
   if (!parts.length) return null;
   parts.push([prior, priorWeight]);
   const w = parts.reduce((a, [, x]) => a + x, 0);

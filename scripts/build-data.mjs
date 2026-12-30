@@ -110,6 +110,8 @@ const ldj = matchEntries(await loadEntries(), all, await readJson('data/leedongj
 log(`이동진 평점: 수집 ${ldj.total}건 중 카탈로그와 일치 ${ldj.matched.size}편, 동명 작품이라 보류 ${ldj.ambiguous.length}건`);
 
 // 6. 점수 계산. 평론가 점수가 하나도 없는 작품은 여기서 빠진다.
+// 애니메이션 시리즈의 평론 자료 (심사위원 상, 평론 매체 베스트 목록). npm run anime 로 만든다.
+const animeCritics = (await readJson('data/anime-critics.json', { items: {} })).items;
 const stats = { catalog: all.length, withCritic: 0, curated: 0, byType: {}, byProvider: {}, catalogCount };
 const curated = [];
 for (const x of all) {
@@ -121,6 +123,7 @@ for (const x of all) {
     mc: wd.mc ?? wp.mc ?? null,
     rt: wd.rt ?? wp.rt ?? null,
     rtAvg: wd.rtAvg ?? wp.rtAvg ?? null,
+    ani: animeCritics[`${x.type}:${x.tmdb}`]?.value ?? null,
   };
   // 시리즈의 평균 평점은 한 시즌 값만 잡히는 일이 많아, 시즌 평균을 낸 긍정 비율이 있으면 그쪽만 쓴다
   if (x.type === 'tv' && c.rt != null) c.rtAvg = null;
@@ -131,7 +134,7 @@ for (const x of all) {
   // 보정을 아예 빼지 않는 것은, 출처가 둘인 작품보다 위로 올라가지 않게 하기 위해서다.
   const ar = cfg.animeSeries;
   const isAnimeSeries = x.type === 'tv' && x.g.includes(16) && !x.g.includes(99);
-  if (ar && isAnimeSeries && c.ldj == null && c.mc == null && c.rt != null && c.rt >= ar.minRt) {
+  if (ar && isAnimeSeries && c.ldj == null && c.mc == null && c.ani == null && c.rt != null && c.rt >= ar.minRt) {
     s = Math.max(cfg.minScore, criticScore(c, cfg.weights, cfg.prior, ar.priorWeight));
   }
   stats.withCritic++;

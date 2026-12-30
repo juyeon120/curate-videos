@@ -55,6 +55,19 @@ if (remote.has(CATALOG)) {
   }
 }
 
+// TODAY? 기록은 날짜별로 합친다. 레포에 이미 있는 날은 레포 것을 따른다 (한번 정한 추천이 바뀌지 않게)
+const PICKS = 'public/data/today.json';
+if (remote.has(PICKS)) {
+  const mine = await fs.readFile(path.join(ROOT, PICKS)).catch(() => null);
+  if (!mine || blobSha(mine) !== remote.get(PICKS)) {
+    const theirs = JSON.parse(Buffer.from((await api('GET', `/git/blobs/${remote.get(PICKS)}`)).content, 'base64').toString('utf8'));
+    const own = mine ? JSON.parse(mine.toString('utf8')) : { days: {} };
+    const merged = { ...own.days, ...theirs.days };
+    const days = Object.fromEntries(Object.keys(merged).sort().slice(-8).map((d) => [d, merged[d]]));
+    await fs.writeFile(path.join(ROOT, PICKS), JSON.stringify({ days }, null, 2) + '\n');
+  }
+}
+
 // git 과 같은 방식으로 파일 해시를 구해, 바뀐 파일만 올린다
 const local = await pool(files, 8, async (rel) => {
   const buf = await fs.readFile(path.join(ROOT, rel));

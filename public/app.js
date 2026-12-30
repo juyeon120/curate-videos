@@ -236,7 +236,7 @@ function hero(pool) {
   sec.className = 'hero';
   sec.innerHTML = `<div class="hero-bg" style="background-image:url('${IMG}w1280${x.backdrop}')"></div>
     <div class="hero-info">
-      <div class="hero-kicker">오늘의 추천 · ${esc(metaLine(x))}</div>
+      <div class="hero-kicker">${esc(metaLine(x))}</div>
       <h1>${esc(x.title)}</h1>
       <div class="scores">${scoreBits(x)}</div>
       <div class="ov">${paragraphs(x.ov)}</div>
@@ -261,7 +261,7 @@ function renderPage() {
   if (path === '/today') {
     rows.classList.add('plain');
     for (const sec of todaySections()) rows.append(sec);
-    if (!rows.children.length) rows.innerHTML = '<p class="status">아직 오늘의 추천이 없습니다.</p>';
+    if (!rows.children.length) rows.innerHTML = '<p class="status">아직 오늘의 큐레이션이 없습니다.</p>';
   } else if (path === '/search') {
     const term = (q.get('q') || '').trim().toLowerCase();
     const hit = items.filter((x) => [x.title, x.orig, ...(x.dir || []), ...(x.cast || [])].some((s) => s && s.toLowerCase().includes(term)));

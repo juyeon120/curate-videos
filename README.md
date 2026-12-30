@@ -3,20 +3,18 @@
 넷플릭스·디즈니+·티빙에서 볼 수 있는 영화, 드라마, 다큐멘터리, 애니메이션을 **평론가 점수만으로** 고르는 큐레이션 사이트.
 관객 평점과 인기 순위는 수집하지 않는다. 비상업용.
 
-- 사이트: https://curation.kimseongmo.com (Vercel 프로젝트 `hate-trash`)
-- 레포: GitHub `juyeon120/hate-trash` (공개). main 에 올리면 Vercel 이 자동으로 배포한다.
+사이트: https://curation.kimseongmo.com
 
 ## 실행
 
 ```
-npm run data              # 카탈로그와 평론가 점수를 모아 public/data/catalog.json, today.json 생성 (.env.local 의 TMDB_API_KEY 필요)
+npm run data              # 카탈로그와 평론가 점수를 모아 public/data/catalog.json, today.json 생성 (TMDB API 키 필요)
 npm run anime             # 애니메이션 평론 자료를 다시 만든다 (자료를 고쳤을 때만. 그 뒤 npm run data)
 npm run dev               # 미리보기 http://localhost:5600
 npm run push -- "메시지"   # GitHub 에 올린다 → 자동 배포
 ```
 
-이 PC 에는 git 이 없어서 `npm run push` 가 gh 로그인을 빌려 GitHub API 로 커밋한다 (`scripts/push.mjs`).
-`.gitignore` 에 적힌 경로와 `.env` 로 시작하는 파일은 올리지 않는다.
+`npm run push` 는 작업 폴더를 GitHub API 로 커밋한다 (`scripts/push.mjs`). GitHub CLI(`gh`) 로그인이 필요하고, `.gitignore` 에 적힌 경로는 올리지 않는다.
 
 ## 아키텍처
 
@@ -147,7 +145,7 @@ flowchart LR
 ## 매일 자동 갱신
 
 `.github/workflows/refresh.yml` 이 매일 새벽 4시(한국 시간)에 수집을 돌리고, `catalog.json` 이나 `today.json` 이 바뀌면 커밋한다.
-그 커밋을 Vercel 이 받아 다시 배포한다. TMDB 키는 레포의 Actions 비밀 값 `TMDB_API_KEY` 에 있다.
+그 커밋을 Vercel 이 받아 다시 배포한다.
 
 - TODAY: 수집할 때마다 오늘과 내일(한국 날짜)의 영화·드라마·애니·다큐 한 편씩을 정해 `public/data/today.json` 에 적는다. 한번 정한 날은 그 작품이 그 분류에 남아 있는 한 바꾸지 않고, 지난 7일치와 내일 것만 남긴다.
 - 직접 돌리기: `gh workflow run refresh.yml -R juyeon120/hate-trash`

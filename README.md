@@ -80,7 +80,7 @@ npm run push -- "메시지"   # GitHub 에 올린다 → 자동 배포
 `.github/workflows/refresh.yml` 이 매일 새벽 4시(한국 시간)에 수집을 돌리고, `catalog.json` 이 바뀌면 커밋한다.
 그 커밋을 Vercel 이 받아 다시 배포한다. TMDB 키는 레포의 Actions 비밀 값 `TMDB_API_KEY` 에 있다.
 
-- TODAY?: 수집할 때마다 오늘과 내일(한국 날짜)의 영화·드라마·애니·다큐 한 편씩을 정해 `public/data/today.json` 에 적는다. 한번 정한 날은 바꾸지 않고, 7일치만 남긴다.
+- TODAY: 수집할 때마다 오늘과 내일(한국 날짜)의 영화·드라마·애니·다큐 한 편씩을 정해 `public/data/today.json` 에 적는다. 한번 정한 날은 바꾸지 않고, 7일치만 남긴다.
 - 직접 돌리기: `gh workflow run refresh.yml -R juyeon120/hate-trash`
 - 작품 수가 지난 결과보다 15% 넘게 줄면 저장하지 않고 실패한다 (수집 오류로 무더기로 빠지는 것을 막는다). 기준을 바꿔서 줄어든 것이면 `npm run data -- --force`.
 - 평론가 점수 조회 결과는 Actions 캐시로 이어 쓰고, 캐시가 없으면 `data/seed/` 의 사본에서 시작한다.

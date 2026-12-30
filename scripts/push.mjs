@@ -55,7 +55,7 @@ if (remote.has(CATALOG)) {
   }
 }
 
-// TODAY? 기록은 날짜별로 합친다. 레포에 이미 있는 날은 레포 것을 따른다 (한번 정한 추천이 바뀌지 않게)
+// TODAY 기록은 날짜별로 합친다. 레포에 이미 있는 날은 레포 것을 따른다 (한번 정한 추천이 바뀌지 않게)
 const PICKS = 'public/data/today.json';
 if (remote.has(PICKS)) {
   const mine = await fs.readFile(path.join(ROOT, PICKS)).catch(() => null);

@@ -1,7 +1,7 @@
 name: 카탈로그 매일 갱신
 
 # 매일 새벽 4시(한국 시간)에 세 서비스의 카탈로그와 평론가 점수를 다시 모은다.
-# public/data/catalog.json 과 today.json(TODAY? 추천)이 바뀌면 커밋하고, Vercel 이 그 커밋을 받아 다시 배포한다.
+# public/data/catalog.json 과 today.json(TODAY 추천)이 바뀌면 커밋하고, Vercel 이 그 커밋을 받아 다시 배포한다.
 on:
   schedule:
     - cron: '0 19 * * *'

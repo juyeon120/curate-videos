@@ -97,7 +97,7 @@ function card(x) {
   return a;
 }
 
-// TODAY?: 날마다 영화·드라마·애니·다큐 한 편씩. 오늘부터 지난 6일까지, 최근 날짜가 위.
+// TODAY: 날마다 영화·드라마·애니·다큐 한 편씩. 오늘부터 지난 6일까지, 최근 날짜가 위.
 const PICK_KINDS = [['movie', '영화'], ['tv', '드라마'], ['anime', '애니'], ['doc', '다큐']];
 function todaySections() {
   const kst = new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Seoul' }).format(new Date()); // YYYY-MM-DD
@@ -107,7 +107,7 @@ function todaySections() {
     const sec = document.createElement('section');
     sec.className = 'day' + (i === 0 ? ' now' : '');
     const when = label.format(new Date(d + 'T12:00:00+09:00'));
-    sec.innerHTML = `<h2>${d === kst ? '오늘 · ' : ''}${esc(when)}</h2><div class="picks"></div>`;
+    sec.innerHTML = (d === kst ? `<h2>오늘의 큐레이션!</h2><p class="when">${esc(when)}</p>` : `<h2>${esc(when)}</h2>`) + '<div class="picks"></div>';
     const box = $('.picks', sec);
     for (const [k, name] of PICK_KINDS) {
       const x = BY_ID.get(TODAY.days[d][k]);

@@ -188,7 +188,7 @@ if (prev && same(prev.items, out.items) && same(prev.providers, out.providers) &
   await writeJson('public/data/catalog.json', out);
 }
 
-// TODAY?: 날마다 영화·드라마·애니·다큐를 한 편씩 고른다 (한국 날짜 기준).
+// TODAY: 날마다 영화·드라마·애니·다큐를 한 편씩 고른다 (한국 날짜 기준).
 // 자정에 바로 바뀌도록 오늘과 내일 것을 미리 정해 두고, 한번 정한 날은 다시 고르지 않는다. 기록은 7일치만 남긴다.
 {
   const picks = (await readJson('public/data/today.json', { days: {} })).days;
@@ -223,7 +223,7 @@ if (prev && same(prev.items, out.items) && same(prev.providers, out.providers) &
   }
   const days = Object.fromEntries(Object.keys(picks).sort().map((d) => [d, picks[d]]));
   await writeJson('public/data/today.json', { days }, true);
-  log(`TODAY? ${kstDate(0)}: ${Object.values(days[kstDate(0)]).join(', ')}`);
+  log(`TODAY ${kstDate(0)}: ${Object.values(days[kstDate(0)]).join(', ')}`);
 }
 
 for (const x of curated) {

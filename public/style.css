@@ -129,9 +129,10 @@ img { display: block; max-width: 100%; }
 
 /* ── TODAY ────────────────────────────── */
 .day { margin: 0 0 46px; }
-.day h2 { margin: 0 var(--pad) 14px; font-size: clamp(20px, 2vw, 27px); font-weight: 800; letter-spacing: -.02em; color: var(--dim); }
-.day.now h2 { color: #fff; font-size: clamp(26px, 3vw, 40px); }
-.day .when { margin: -6px var(--pad) 16px; color: var(--dim); font-size: 17px; font-weight: 600; }
+.day h2, .past-title { margin: 0 var(--pad) 14px; color: #fff; font-size: clamp(26px, 3vw, 40px); font-weight: 800; letter-spacing: -.02em; }
+.past-title { margin-top: 26px; margin-bottom: 20px; }
+.day .when { margin: 0 var(--pad) 14px; color: var(--dim); font-size: 17px; font-weight: 700; }
+.day h2 + .when { margin-top: -6px; margin-bottom: 16px; }
 .picks { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; padding: 0 var(--pad); }
 .pick { display: block; border-radius: 8px; overflow: hidden; background: var(--panel); transition: transform .18s; }
 .pick:hover, .pick:focus-visible { transform: translateY(-4px); }

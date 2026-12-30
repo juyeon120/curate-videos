@@ -103,11 +103,14 @@ function todaySections() {
   const kst = new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Seoul' }).format(new Date()); // YYYY-MM-DD
   const label = new Intl.DateTimeFormat('ko-KR', { timeZone: 'Asia/Seoul', month: 'long', day: 'numeric', weekday: 'short' });
   const days = Object.keys(TODAY.days || {}).filter((d) => d <= kst).sort().reverse().slice(0, 7);
-  return days.map((d, i) => {
+  const out = [];
+  let pastTitled = false;
+  for (const d of days) {
+    const isToday = d === kst;
     const sec = document.createElement('section');
-    sec.className = 'day' + (i === 0 ? ' now' : '');
+    sec.className = 'day' + (isToday ? ' now' : '');
     const when = label.format(new Date(d + 'T12:00:00+09:00'));
-    sec.innerHTML = (d === kst ? `<h2>오늘의 큐레이션!</h2><p class="when">${esc(when)}</p>` : `<h2>${esc(when)}</h2>`) + '<div class="picks"></div>';
+    sec.innerHTML = (isToday ? '<h2>오늘의 큐레이션!</h2>' : '') + `<p class="when">${esc(when)}</p><div class="picks"></div>`;
     const box = $('.picks', sec);
     for (const [k, name] of PICK_KINDS) {
       const x = BY_ID.get(TODAY.days[d][k]);
@@ -120,8 +123,17 @@ function todaySections() {
         <div class="body"><span class="t">${esc(x.title)}</span><span class="m">${esc(metaLine(x))}</span></div>`;
       box.append(a);
     }
-    return box.children.length ? sec : null;
-  }).filter(Boolean);
+    if (!box.children.length) continue;
+    if (!isToday && !pastTitled) {
+      const h = document.createElement('h2');
+      h.className = 'past-title';
+      h.textContent = '지난 큐레이션!';
+      out.push(h);
+      pastTitled = true;
+    }
+    out.push(sec);
+  }
+  return out;
 }
 
 // 가로 줄: 끝에 가까워지면 다음 묶음을 이어 붙인다. 개수 제한 없음.

@@ -59,6 +59,27 @@ function metaLine(x) {
   parts.push(x.p.map((p) => DATA.providers[p]?.label).filter(Boolean).join(' · '));
   return parts.filter(Boolean).join(' · ');
 }
+// 설명글을 문장이 끝나는 자리에서 두세 문장짜리 문단으로 나눈다. 원문에 줄바꿈이 있으면 그것도 지킨다.
+function paragraphs(text) {
+  const out = [];
+  for (const block of text.split(/\n+/)) {
+    // "J. 로버트" 같은 약자에서 끊지 않도록, 한글이나 닫는 부호 뒤의 마침표만 문장 끝으로 본다
+    const sentences = block.trim().replace(/([가-힣)\]"'”’」』][.!?…]+["'”’」』)\]]*)\s+/g, '$1\n').split('\n').filter(Boolean);
+    const paras = [];
+    let cur = '';
+    for (const s of sentences) {
+      cur = cur ? `${cur} ${s}` : s;
+      if (cur.length >= 80) {
+        paras.push(cur);
+        cur = '';
+      }
+    }
+    if (cur && cur.length < 40 && paras.length) paras[paras.length - 1] += ' ' + cur;
+    else if (cur) paras.push(cur);
+    out.push(...paras);
+  }
+  return out.map((p) => `<p>${esc(p)}</p>`).join('');
+}
 function scoreBits(x) {
   const c = x.c;
   const bits = [`<span class="score-num">${Math.round(x.s)}<small>평론가</small></span>`];
@@ -218,7 +239,7 @@ function hero(pool) {
       <div class="hero-kicker">오늘의 추천 · ${esc(metaLine(x))}</div>
       <h1>${esc(x.title)}</h1>
       <div class="scores">${scoreBits(x)}</div>
-      <p class="ov">${esc(x.ov)}</p>
+      <div class="ov">${paragraphs(x.ov)}</div>
       <div class="btns"><a class="btn primary" href="${titleHref(x.id)}">상세 정보</a></div>
     </div>`;
   return sec;
@@ -316,7 +337,7 @@ function renderModal() {
         <div class="critic-head"><span class="score-num">${x.s.toFixed(1)}<small>평론가 종합</small></span></div>
         ${lines.length ? `<dl>${lines.join('')}</dl>` : ''}
       </div>
-      ${x.ov ? `<p class="m-ov">${esc(x.ov)}</p>` : ''}
+      ${x.ov ? `<div class="m-ov">${paragraphs(x.ov)}</div>` : ''}
       ${x.dir?.length ? `<p class="m-people"><b>${x.t === 'tv' ? '크리에이터' : '감독'}</b> ${esc(x.dir.join(', '))}</p>` : ''}
       ${x.cast?.length ? `<p class="m-people"><b>출연</b> ${esc(x.cast.join(', '))}</p>` : ''}
       <div class="watch">${watch}</div>

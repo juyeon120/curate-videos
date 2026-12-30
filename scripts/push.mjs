@@ -1,6 +1,6 @@
 // 작업 폴더를 GitHub 레포의 main 에 그대로 올린다. 이 PC 에 git 이 없어서 gh 로그인을 빌려 API 로 커밋한다.
 // 실행: npm run push -- "커밋 메시지"
-// .gitignore 에 적힌 경로(.env.local, data/cache 등)는 올리지 않는다.
+// .gitignore 에 적힌 경로(data/cache 등)는 올리지 않는다. 레포가 공개라서 .env 로 시작하는 파일은 .gitignore 와 상관없이 막는다.
 import { execFileSync } from 'node:child_process';
 import crypto from 'node:crypto';
 import fs from 'node:fs/promises';
@@ -21,8 +21,15 @@ async function api(method, p, body) {
   return res.json();
 }
 
-const ignore = (await fs.readFile(path.join(ROOT, '.gitignore'), 'utf8')).split(/\r?\n/).map((s) => s.trim().replace(/\/$/, '')).filter(Boolean);
-const ignored = (rel) => ignore.some((r) => rel === r || rel.startsWith(r + '/'));
+// git 처럼 읽는다: * 는 / 를 뺀 아무 글자, / 가 없는 규칙은 어느 깊이의 폴더에서나 적용된다
+const ignore = ['.env*', ...(await fs.readFile(path.join(ROOT, '.gitignore'), 'utf8')).split(/\r?\n/)]
+  .map((s) => s.trim().replace(/\/$/, ''))
+  .filter((s) => s && !s.startsWith('#'))
+  .map((s) => ({
+    anywhere: !s.includes('/'),
+    re: new RegExp('^' + s.replace(/^\//, '').replace(/[.+^${}()|[\]\\?]/g, '\\$&').replace(/\*+/g, '[^/]*') + '$'),
+  }));
+const ignored = (rel) => ignore.some((r) => r.re.test(r.anywhere ? path.posix.basename(rel) : rel));
 
 async function walk(dir, out = []) {
   for (const e of await fs.readdir(path.join(ROOT, dir), { withFileTypes: true })) {

@@ -4,7 +4,7 @@
 관객 평점과 인기 순위는 수집하지 않는다. 비상업용.
 
 - 사이트: https://curation.kimseongmo.com (Vercel 프로젝트 `hate-trash`)
-- 레포: GitHub `juyeon120/hate-trash` (비공개). main 에 올리면 Vercel 이 자동으로 배포한다.
+- 레포: GitHub `juyeon120/hate-trash` (공개). main 에 올리면 Vercel 이 자동으로 배포한다.
 
 ## 실행
 
@@ -16,7 +16,7 @@ npm run push -- "메시지"   # GitHub 에 올린다 → 자동 배포
 ```
 
 이 PC 에는 git 이 없어서 `npm run push` 가 gh 로그인을 빌려 GitHub API 로 커밋한다 (`scripts/push.mjs`).
-`.gitignore` 에 적힌 경로는 올리지 않는다.
+`.gitignore` 에 적힌 경로와 `.env` 로 시작하는 파일은 올리지 않는다.
 
 ## 아키텍처
 

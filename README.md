@@ -163,7 +163,7 @@ flowchart LR
 | `scripts/build-data.mjs` | 수집 순서 전체. `lib/tmdb.mjs` 카탈로그, `lib/critics.mjs` 평론가 점수, `lib/leedongjin.mjs` 이동진 평점, `lib/score.mjs` 종합 점수 |
 | `scripts/build-anime.mjs` | 애니메이션 평론 자료를 카탈로그와 잇는다 |
 | `scripts/push.mjs`, `scripts/serve.mjs` | GitHub 에 올리기, 로컬 미리보기 |
-| `data/raw/` | 원본 자료 (이동진 평점 기사, 애니메이션 수상작 목록). 덮어쓰지 않는다 |
+| `data/raw/` | 원본 자료 (기사에서 옮긴 이동진 별점, 애니메이션 수상작 목록). 덮어쓰지 않는다 |
 | `data/*.json` | 직접 관리하는 자료와 `npm run anime` 의 결과 |
 | `data/seed/` | 자동 갱신이 처음 돌 때 쓰는 조회 결과 사본 |
 | `data/cache/` | 조회 결과 보관, 실행 결과 요약 `report.json`. 레포에 올리지 않는다 |

@@ -91,6 +91,9 @@ await pool(changed, 4, async (f) => {
   if (b.sha !== f.sha) throw new Error(`해시가 다릅니다: ${f.rel}`);
 });
 const tree = await api('POST', '/git/trees', { tree: local.map((f) => ({ path: f.rel, mode: '100644', type: 'blob', sha: f.sha })) });
-const commit = await api('POST', '/git/commits', { message, tree: tree.sha, parents: [head] });
+// 레포가 공개라서 계정 이메일 대신 GitHub 의 비공개용 주소로 커밋한다
+const { login, id } = JSON.parse(execFileSync('gh', ['api', 'user'], { encoding: 'utf8' }));
+const author = { name: login, email: `${id}+${login}@users.noreply.github.com` };
+const commit = await api('POST', '/git/commits', { message, tree: tree.sha, parents: [head], author, committer: author });
 await api('PATCH', '/git/refs/heads/main', { sha: commit.sha });
 console.log(`올림: 바뀐 파일 ${changed.length}개, 지운 파일 ${removed.length}개, 전체 ${local.length}개 → ${repo}@${commit.sha.slice(0, 7)}`);

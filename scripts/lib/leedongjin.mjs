@@ -1,23 +1,10 @@
 // 이동진 평점: 공개 기사에 실린 것만 쓴다 (출처 주소를 함께 보관).
-//  1) data/raw/wikitree-131015.html     2013년 7월까지의 평점 정리본 (10점 만점 → 별 5개로 환산)
+//  1) data/raw/leedongjin-2013.json     2013년 7월까지의 평점 정리 기사에서 제목과 별점만 옮긴 것
 //  2) data/raw/leedongjin-articles.json 그 뒤 기사에서 모은 별점
 //  3) data/leedongjin-manual.json       직접 적어 넣는 별점 (가장 우선)
-import fs from 'node:fs/promises';
-import path from 'node:path';
-import { ROOT, norm, mainPart, readJson } from './util.mjs';
+import { norm, mainPart, readJson } from './util.mjs';
 
 const SRC_2013 = 'https://www.wikitree.co.kr/articles/131015';
-
-const decode = (s) =>
-  s
-    .replace(/<[^>]+>/g, '')
-    .replace(/&nbsp;/g, ' ')
-    .replace(/&amp;/g, '&')
-    .replace(/&lt;/g, '<')
-    .replace(/&gt;/g, '>')
-    .replace(/&quot;/g, '"')
-    .replace(/&#0?39;/g, "'")
-    .trim();
 
 /** 끝에 붙은 "(감독 이름)" 같은 구분 표시를 뗀다. */
 function splitHint(title) {
@@ -25,36 +12,10 @@ function splitHint(title) {
   return m ? { title: m[1], hint: m[2] } : { title, hint: null };
 }
 
-export function parse2013(html) {
-  const out = [];
-  let stars = null;
-  for (const m of html.matchAll(/<p[^>]*>([\s\S]*?)<\/p>/g)) {
-    const text = decode(m[1]);
-    const band = text.match(/^(\d{1,2})\s*점\s*\(\s*[★☆]+\s*\)$/);
-    if (band) {
-      stars = Number(band[1]) / 2;
-      continue;
-    }
-    if (stars == null) continue;
-    // 대부분 "☆ 제목 - 한줄평" 이고, 드물게 구분자가 " : " 나 ". " 인 줄이 있다
-    const e =
-      text.match(/^[☆★]\s*(.+?)\s+-\s+(.*)$/) ||
-      text.match(/^[☆★]\s*(.+)\s+:\s+(.*)$/) ||
-      text.match(/^[☆★]\s*(.+?)\.\s+(.*)$/) ||
-      text.match(/^[☆★]\s*(.+)$/);
-    if (!e) continue;
-    const { title, hint } = splitHint(e[1].trim());
-    out.push({ title, hint, note: e[2]?.trim() || null, stars, kind: 'movie', maxYear: 2013, source: SRC_2013, date: '2013-07-31' });
-  }
-  return out;
-}
-
 export async function loadEntries() {
   const entries = [];
-  try {
-    entries.push(...parse2013(await fs.readFile(path.join(ROOT, 'data/raw/wikitree-131015.html'), 'utf8')));
-  } catch (e) {
-    if (e.code !== 'ENOENT') throw e;
+  for (const a of await readJson('data/raw/leedongjin-2013.json', [])) {
+    entries.push({ title: a.title, hint: a.hint || null, note: null, stars: a.stars, kind: 'movie', maxYear: 2013, source: SRC_2013, date: '2013-07-31' });
   }
   const articles = [
     ...(await readJson('data/raw/leedongjin-articles.json', [])),

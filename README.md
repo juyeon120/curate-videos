@@ -3,17 +3,28 @@
 넷플릭스·디즈니+·티빙에서 볼 수 있는 영화, 시리즈, 다큐멘터리, 애니메이션을 **평론가 점수만으로** 고르는 큐레이션 사이트.
 관객 평점과 인기 순위는 수집하지 않는다. 이동진 별점의 가중치가 가장 높다. 비상업용.
 
-배포: Vercel, https://curation.kimseongmo.com
+- 사이트: https://curation.kimseongmo.com (Vercel 프로젝트 `hate-trash`)
+- 레포: GitHub `juyeon120/hate-trash` (비공개). main 에 올리면 Vercel 이 자동으로 배포한다.
 
 ## 실행
 
 ```
-npm run data     # 카탈로그와 평론가 점수를 모아 public/data/catalog.json 생성 (.env.local 의 TMDB_API_KEY 필요)
-npm run dev      # 미리보기 http://localhost:5600
-npm run deploy   # vercel deploy --prod
+npm run data              # 카탈로그와 평론가 점수를 모아 public/data/catalog.json 생성 (.env.local 의 TMDB_API_KEY 필요)
+npm run dev               # 미리보기 http://localhost:5600
+npm run push -- "메시지"   # GitHub 에 올린다 → 자동 배포
 ```
 
-작품이 서비스에 들어오고 빠지는 것을 반영하려면 `npm run data` 후 다시 배포한다.
+이 PC 에는 git 이 없어서 `npm run push` 가 gh 로그인을 빌려 GitHub API 로 커밋한다 (`scripts/push.mjs`).
+`.gitignore` 에 적힌 경로는 올리지 않는다.
+
+## 매일 자동 갱신
+
+`.github/workflows/refresh.yml` 이 매일 새벽 4시(한국 시간)에 수집을 돌리고, `catalog.json` 이 바뀌면 커밋한다.
+그 커밋을 Vercel 이 받아 다시 배포한다. TMDB 키는 레포의 Actions 비밀 값 `TMDB_API_KEY` 에 있다.
+
+- 직접 돌리기: `gh workflow run refresh.yml -R juyeon120/hate-trash`
+- 작품 수가 지난 결과보다 15% 넘게 줄면 저장하지 않고 실패한다 (수집 오류로 무더기로 빠지는 것을 막는다). 기준을 바꿔서 줄어든 것이면 `npm run data -- --force`.
+- 평론가 점수 조회 결과는 Actions 캐시로 이어 쓰고, 캐시가 없으면 `data/seed/` 의 사본에서 시작한다.
 
 ## 구조
 

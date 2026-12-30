@@ -39,11 +39,26 @@ const head = (await api('GET', '/git/ref/heads/main')).object.sha;
 const headTree = (await api('GET', `/git/commits/${head}`)).tree.sha;
 const remote = new Map((await api('GET', `/git/trees/${headTree}?recursive=1`)).tree.filter((t) => t.type === 'blob').map((t) => [t.path, t.sha]));
 
+const blobSha = (buf) => crypto.createHash('sha1').update(`blob ${buf.length}\0`).update(buf).digest('hex');
+
+// 매일 자동 갱신이 올린 catalog.json 이 이 PC 것보다 새것이면, 덮어쓰지 않도록 먼저 받아 둔다
+const CATALOG = 'public/data/catalog.json';
+if (remote.has(CATALOG)) {
+  const mine = await fs.readFile(path.join(ROOT, CATALOG)).catch(() => null);
+  if (!mine || blobSha(mine) !== remote.get(CATALOG)) {
+    const theirs = Buffer.from((await api('GET', `/git/blobs/${remote.get(CATALOG)}`)).content, 'base64');
+    const at = (buf) => (buf ? JSON.parse(buf.toString('utf8')).generatedAt : '');
+    if (at(theirs) > at(mine)) {
+      await fs.writeFile(path.join(ROOT, CATALOG), theirs);
+      console.log('레포의 catalog.json 이 더 새것이라 받아 왔습니다.');
+    }
+  }
+}
+
 // git 과 같은 방식으로 파일 해시를 구해, 바뀐 파일만 올린다
 const local = await pool(files, 8, async (rel) => {
   const buf = await fs.readFile(path.join(ROOT, rel));
-  const sha = crypto.createHash('sha1').update(`blob ${buf.length}\0`).update(buf).digest('hex');
-  return { rel, buf, sha };
+  return { rel, buf, sha: blobSha(buf) };
 });
 const changed = local.filter((f) => remote.get(f.rel) !== f.sha);
 const removed = [...remote.keys()].filter((p) => !local.some((f) => f.rel === p));

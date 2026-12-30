@@ -2,3 +2,6 @@
 .vercel
 node_modules
 data/cache
+
+.vercel
+.env*

@@ -1,4 +1,5 @@
 .env.local
-data
-scripts
+/data
+/scripts
+/.github
 node_modules

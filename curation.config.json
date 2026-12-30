@@ -3,6 +3,7 @@
   "minScore": 75,
   "prior": 70,
   "priorWeight": 1.5,
+  "animeSeries": { "minRt": 95, "priorWeight": 0.4 },
   "mustWatch": {
     "ldjHighMinMc": 70,
     "ldjHighMinRt": 80,

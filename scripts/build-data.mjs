@@ -124,8 +124,16 @@ for (const x of all) {
   };
   // 시리즈의 평균 평점은 한 시즌 값만 잡히는 일이 많아, 시즌 평균을 낸 긍정 비율이 있으면 그쪽만 쓴다
   if (x.type === 'tv' && c.rt != null) c.rtAvg = null;
-  const s = criticScore(c, cfg.weights, cfg.prior, cfg.priorWeight);
+  let s = criticScore(c, cfg.weights, cfg.prior, cfg.priorWeight);
   if (s == null) continue;
+  // 애니메이션 시리즈는 해외 평론가 점수가 로튼토마토 하나뿐인 작품이 대부분이라, 기준 점수 쪽으로 당기는 보정을 받으면
+  // 100% 여도 최소 점수를 넘지 못한다. 출처가 로튼토마토뿐이고 긍정 비율이 animeSeries.minRt 이상이면 보정을 약하게 걸어 통과시킨다.
+  // 보정을 아예 빼지 않는 것은, 출처가 둘인 작품보다 위로 올라가지 않게 하기 위해서다.
+  const ar = cfg.animeSeries;
+  const isAnimeSeries = x.type === 'tv' && x.g.includes(16) && !x.g.includes(99);
+  if (ar && isAnimeSeries && c.ldj == null && c.mc == null && c.rt != null && c.rt >= ar.minRt) {
+    s = Math.max(cfg.minScore, criticScore(c, cfg.weights, cfg.prior, ar.priorWeight));
+  }
   stats.withCritic++;
   if (s < cfg.minScore) continue;
   if (l?.note) c.ldjNote = l.note;

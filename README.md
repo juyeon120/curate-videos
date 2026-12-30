@@ -12,7 +12,7 @@
 
 ```mermaid
 flowchart LR
-  subgraph SRC["외부 데이터"]
+  subgraph SRC["데이터 출처"]
     TMDB["TMDB API<br/>카탈로그·상세 정보"]
     WD["Wikidata SPARQL<br/>메타크리틱·로튼토마토"]
     WP["영문 위키백과 API<br/>없는 점수 보충"]
@@ -20,7 +20,7 @@ flowchart LR
   end
   subgraph BUILD["수집 (Node.js)"]
     B["scripts/build-data.mjs"]
-    C[("data/cache<br/>API 응답 보관")]
+    C[("data/cache<br/>조회 결과 보관")]
   end
   J["public/data/<br/>catalog.json, today.json"]
   V["Vercel CDN"]
@@ -38,9 +38,9 @@ flowchart LR
 수집은 다음 순서로 진행된다.
 
 1. TMDB 에서 세 서비스의 한국 카탈로그를 전부 가져온다. 한 조건에 500페이지까지만 주므로, 넘으면 날짜 구간을 반으로 나눠 다시 묻는다.
-2. TMDB ID 로 Wikidata 에서 평론가 점수를 찾고, 메타스코어가 없는 영화와 모든 시리즈는 영문 위키백과 본문에서 읽는다.
+2. TMDB ID 로 Wikidata 에서 평론가 점수를 찾고, 메타스코어가 없는 영화와 모든 시리즈는 영문 위키백과 본문에서도 읽는다. Wikidata 값이 먼저이고, 위키백과 값은 빈 곳만 채운다.
 3. 이동진 평점을 제목과 연도로 카탈로그에 붙인다.
-4. 종합 점수를 계산해 최소 점수를 넘는 작품만 남기고, 그 작품만 상세 정보(감독, 출연, 예고편)를 받는다.
+4. 종합 점수를 계산해 최소 점수(75) 이상인 작품만 남기고, 그 작품만 상세 정보(감독, 출연, 예고편)를 받는다.
 5. `catalog.json` 과 `today.json` 으로 내보낸다.
 
 **종합 점수**는 점수를 100점 기준으로 맞춘 뒤 가중 평균하고, 기준 점수 70을 가중치 1.5만큼 섞는다. 출처가 하나뿐인 작품이 여러 평론가가 고르게 높게 준 작품보다 위에 오는 것을 막기 위해서다.
@@ -49,16 +49,16 @@ flowchart LR
 |---|---|---|
 | 이동진 별점 (5점 만점) | × 20 | 3 |
 | 메타크리틱 | 그대로 | 1.5 |
-| 로튼토마토 | 평균 평점 × 10. 긍정 비율만 있으면 0.6 × % + 20 | 1 |
+| 로튼토마토 | 평균 평점 × 10. 긍정 비율만 있으면 0.6 × % + 20. 시리즈는 긍정 비율이 있으면 평균 평점 대신 그쪽을 쓴다 | 1 |
 
-이동진 평점은 계산에만 쓰고 `catalog.json` 에는 넣지 않는다.
+이동진 별점 자체는 `catalog.json` 에 넣지 않는다. 종합 점수와 무조건 봐야 할 작품 표시에만 반영된다.
 
 ## 기술
 
 | 영역 | 사용한 것 |
 |---|---|
 | 화면 | HTML, CSS, JavaScript (프레임워크·빌드 없음). 주소의 `#` 뒤로 화면을 나누고, 카드는 스크롤하는 만큼 이어 그린다 |
-| 브라우저 저장 | `localStorage` (고른 서비스, MY 목록) |
+| 브라우저 저장 | `localStorage` (고른 서비스, MY 목록, 정렬 방식) |
 | 수집 | Node.js ES 모듈. 외부 npm 패키지 없음 (내장 `fetch`) |
 | 안정성 | 요청 제한(429)·서버 오류는 간격을 늘려 재시도, 동시 요청 수 제한, 유효 기간이 있는 파일 캐시 |
 | 자동화 | GitHub Actions (매일 수집·커밋) |
@@ -77,10 +77,10 @@ npm run push -- "메시지"   # GitHub 에 올린다 → 자동 배포
 
 ## 매일 자동 갱신
 
-`.github/workflows/refresh.yml` 이 매일 새벽 4시(한국 시간)에 수집을 돌리고, `catalog.json` 이 바뀌면 커밋한다.
+`.github/workflows/refresh.yml` 이 매일 새벽 4시(한국 시간)에 수집을 돌리고, `catalog.json` 이나 `today.json` 이 바뀌면 커밋한다.
 그 커밋을 Vercel 이 받아 다시 배포한다. TMDB 키는 레포의 Actions 비밀 값 `TMDB_API_KEY` 에 있다.
 
-- TODAY: 수집할 때마다 오늘과 내일(한국 날짜)의 영화·드라마·애니·다큐 한 편씩을 정해 `public/data/today.json` 에 적는다. 한번 정한 날은 바꾸지 않고, 7일치만 남긴다.
+- TODAY: 수집할 때마다 오늘과 내일(한국 날짜)의 영화·드라마·애니·다큐 한 편씩을 정해 `public/data/today.json` 에 적는다. 한번 정한 날은 그 작품이 목록에 남아 있는 한 바꾸지 않고, 지난 7일치와 내일 것만 남긴다.
 - 직접 돌리기: `gh workflow run refresh.yml -R juyeon120/hate-trash`
 - 작품 수가 지난 결과보다 15% 넘게 줄면 저장하지 않고 실패한다 (수집 오류로 무더기로 빠지는 것을 막는다). 기준을 바꿔서 줄어든 것이면 `npm run data -- --force`.
 - 평론가 점수 조회 결과는 Actions 캐시로 이어 쓰고, 캐시가 없으면 `data/seed/` 의 사본에서 시작한다.
@@ -91,9 +91,9 @@ npm run push -- "메시지"   # GitHub 에 올린다 → 자동 배포
 |---|---|
 | `curation.config.json` | 가중치(이동진 3, 메타크리틱 1.5, 로튼토마토 1), 최소 점수(75), 무조건 봐야 할 작품 기준, 서비스 이름 |
 | `scripts/build-data.mjs` | 수집 순서 전체. `lib/tmdb.mjs` 카탈로그, `lib/critics.mjs` 평론가 점수, `lib/leedongjin.mjs` 이동진 평점, `lib/score.mjs` 종합 점수 |
-| `data/raw/` | 이동진 평점 원본 (2013 정리본 HTML, 그 뒤 기사에서 모은 `leedongjin-articles.json`). 덮어쓰지 않는다 |
+| `data/raw/` | 이동진 평점 원본 (2013 정리본 HTML, 그 뒤 기사에서 모은 `leedongjin-articles.json`, `leedongjin-articles-2.json`). 덮어쓰지 않는다 |
 | `data/leedongjin-manual.json` | 직접 추가하는 별점. 가장 우선한다 |
-| `data/cache/` | API 응답 보관, 실행 결과 요약 `report.json` |
+| `data/cache/` | 조회 결과 보관, 실행 결과 요약 `report.json` |
 | `public/` | 사이트 (빌드 없는 정적 파일). 화면에 쓰는 데이터는 `data/catalog.json` 과 `data/today.json` 이 전부 |
 
 ## 이동진 별점 직접 추가

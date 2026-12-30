@@ -1,0 +1,4 @@
+.env.local
+data
+scripts
+node_modules

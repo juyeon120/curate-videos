@@ -1,0 +1,12 @@
+{
+  "name": "hate-trash",
+  "private": true,
+  "type": "module",
+  "repository": "juyeon120/hate-trash",
+  "scripts": {
+    "data": "node scripts/build-data.mjs",
+    "dev": "node scripts/serve.mjs",
+    "push": "node scripts/push.mjs",
+    "deploy": "vercel deploy --prod"
+  }
+}

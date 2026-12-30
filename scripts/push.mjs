@@ -1,0 +1,61 @@
+// 작업 폴더를 GitHub 레포의 main 에 그대로 올린다. 이 PC 에 git 이 없어서 gh 로그인을 빌려 API 로 커밋한다.
+// 실행: npm run push -- "커밋 메시지"
+// .gitignore 에 적힌 경로(.env.local, data/cache 등)는 올리지 않는다.
+import { execFileSync } from 'node:child_process';
+import crypto from 'node:crypto';
+import fs from 'node:fs/promises';
+import path from 'node:path';
+import { ROOT, readJson, pool } from './lib/util.mjs';
+
+const repo = (await readJson('package.json')).repository;
+const message = process.argv[2] || `update ${new Date().toISOString().slice(0, 10)}`;
+const token = execFileSync('gh', ['auth', 'token'], { encoding: 'utf8' }).trim();
+
+async function api(method, p, body) {
+  const res = await fetch(`https://api.github.com/repos/${repo}${p}`, {
+    method,
+    headers: { Authorization: `Bearer ${token}`, Accept: 'application/vnd.github+json', 'X-GitHub-Api-Version': '2022-11-28' },
+    body: body ? JSON.stringify(body) : undefined,
+  });
+  if (!res.ok) throw new Error(`${method} ${p}: HTTP ${res.status} ${(await res.text()).slice(0, 200)}`);
+  return res.json();
+}
+
+const ignore = (await fs.readFile(path.join(ROOT, '.gitignore'), 'utf8')).split(/\r?\n/).map((s) => s.trim().replace(/\/$/, '')).filter(Boolean);
+const ignored = (rel) => ignore.some((r) => rel === r || rel.startsWith(r + '/'));
+
+async function walk(dir, out = []) {
+  for (const e of await fs.readdir(path.join(ROOT, dir), { withFileTypes: true })) {
+    const rel = dir ? `${dir}/${e.name}` : e.name;
+    if (ignored(rel)) continue;
+    if (e.isDirectory()) await walk(rel, out);
+    else if (e.isFile()) out.push(rel);
+  }
+  return out;
+}
+
+const files = await walk('');
+const head = (await api('GET', '/git/ref/heads/main')).object.sha;
+const headTree = (await api('GET', `/git/commits/${head}`)).tree.sha;
+const remote = new Map((await api('GET', `/git/trees/${headTree}?recursive=1`)).tree.filter((t) => t.type === 'blob').map((t) => [t.path, t.sha]));
+
+// git 과 같은 방식으로 파일 해시를 구해, 바뀐 파일만 올린다
+const local = await pool(files, 8, async (rel) => {
+  const buf = await fs.readFile(path.join(ROOT, rel));
+  const sha = crypto.createHash('sha1').update(`blob ${buf.length}\0`).update(buf).digest('hex');
+  return { rel, buf, sha };
+});
+const changed = local.filter((f) => remote.get(f.rel) !== f.sha);
+const removed = [...remote.keys()].filter((p) => !local.some((f) => f.rel === p));
+if (!changed.length && !removed.length) {
+  console.log('바뀐 파일이 없습니다.');
+  process.exit(0);
+}
+await pool(changed, 4, async (f) => {
+  const b = await api('POST', '/git/blobs', { content: f.buf.toString('base64'), encoding: 'base64' });
+  if (b.sha !== f.sha) throw new Error(`해시가 다릅니다: ${f.rel}`);
+});
+const tree = await api('POST', '/git/trees', { tree: local.map((f) => ({ path: f.rel, mode: '100644', type: 'blob', sha: f.sha })) });
+const commit = await api('POST', '/git/commits', { message, tree: tree.sha, parents: [head] });
+await api('PATCH', '/git/refs/heads/main', { sha: commit.sha });
+console.log(`올림: 바뀐 파일 ${changed.length}개, 지운 파일 ${removed.length}개, 전체 ${local.length}개 → ${repo}@${commit.sha.slice(0, 7)}`);

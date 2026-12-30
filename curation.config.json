@@ -1,0 +1,22 @@
+{
+  "region": "KR",
+  "minScore": 75,
+  "prior": 70,
+  "priorWeight": 1.5,
+  "mustWatch": {
+    "ldjHighMinMc": 70,
+    "ldjHighMinRt": 80,
+    "minMc": 88,
+    "minRt": 90
+  },
+  "weights": {
+    "leeDongjin": 3,
+    "metacritic": 1.5,
+    "rottenTomatoes": 1
+  },
+  "providers": {
+    "nfx": { "label": "넷플릭스", "match": "^netflix" },
+    "dsp": { "label": "디즈니+", "match": "disney" },
+    "tvg": { "label": "티빙", "match": "tving|티빙" }
+  }
+}

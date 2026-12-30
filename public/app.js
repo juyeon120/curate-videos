@@ -10,9 +10,10 @@ const DOC = 99;
 const ANI = 16;
 const CATS = {
   '/movie': { name: '영화', test: (x) => x.t === 'movie' && !x.g.includes(DOC) },
-  '/tv': { name: '시리즈', test: (x) => x.t === 'tv' && !x.g.includes(DOC) },
+  // 애니메이션 영화는 영화에, 애니메이션 시리즈만 애니메이션에 넣는다. 드라마는 애니메이션과 다큐멘터리를 뺀 시리즈.
+  '/tv': { name: '드라마', test: (x) => x.t === 'tv' && !x.g.includes(DOC) && !x.g.includes(ANI) },
   '/doc': { name: '다큐멘터리', test: (x) => x.g.includes(DOC) },
-  '/anime': { name: '애니메이션', test: (x) => x.g.includes(ANI) },
+  '/anime': { name: '애니메이션', test: (x) => x.t === 'tv' && x.g.includes(ANI) && !x.g.includes(DOC) },
 };
 
 const $ = (s, el = document) => el.querySelector(s);
@@ -267,7 +268,7 @@ function renderPage() {
     add(makeRow('무조건 봐야 할 작품', mustWatch(items)));
     add(makeRow('평론가 점수 최상위', items.slice(0, 80)));
     for (const p of Object.keys(DATA.providers)) add(makeRow(provName(p), items.filter((x) => x.p.includes(p))));
-    add(makeRow('시리즈', items.filter(CATS['/tv'].test)));
+    add(makeRow('드라마', items.filter(CATS['/tv'].test)));
     add(makeRow('다큐멘터리', items.filter(CATS['/doc'].test)));
     add(makeRow('애니메이션', items.filter(CATS['/anime'].test)));
     add(makeRow('한국 작품', items.filter((x) => x.lang === 'ko')));

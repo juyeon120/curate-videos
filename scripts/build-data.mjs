@@ -196,9 +196,10 @@ if (prev && same(prev.items, out.items) && same(prev.providers, out.providers) &
   const isDoc = (x) => x.g.includes(99);
   const isAni = (x) => x.g.includes(16);
   const cats = {
-    movie: (x) => x.type === 'movie' && !isDoc(x) && !isAni(x),
+    // 사이트의 분류와 같다: 애니메이션 영화는 영화, 애니메이션 시리즈만 애니
+    movie: (x) => x.type === 'movie' && !isDoc(x),
     tv: (x) => x.type === 'tv' && !isDoc(x) && !isAni(x),
-    anime: (x) => isAni(x) && !isDoc(x),
+    anime: (x) => x.type === 'tv' && isAni(x) && !isDoc(x),
     doc: isDoc,
   };
   const idOf = (x) => (x.type === 'movie' ? 'm' : 't') + x.tmdb;
@@ -208,12 +209,13 @@ if (prev && same(prev.items, out.items) && same(prev.providers, out.providers) &
     const must = list.filter((x) => x.must);
     return (must.length >= 30 ? must : list.slice(0, 40)).map(idOf);
   };
-  const alive = new Set(curated.map(idOf));
+  const byId = new Map(curated.map((x) => [idOf(x), x]));
+  const fits = (k, id) => byId.has(id) && cats[k](byId.get(id)); // 사이트에 남아 있고 그 분류에 맞는 작품인가
   for (const d of Object.keys(picks)) if (d < kstDate(-6)) delete picks[d];
   for (const d of [kstDate(0), kstDate(1)]) {
     const day = (picks[d] ||= {});
     for (const k of Object.keys(cats)) {
-      if (day[k] && alive.has(day[k])) continue;
+      if (day[k] && fits(k, day[k])) continue;
       const used = new Set(Object.values(picks).flatMap((v) => Object.values(v)));
       const pool = poolOf(k);
       const fresh = pool.filter((id) => !used.has(id)); // 남아 있는 기록과 겹치지 않게

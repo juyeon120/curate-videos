@@ -3,7 +3,7 @@
 넷플릭스·디즈니+·티빙에서 볼 수 있는 영화, 드라마, 다큐멘터리, 애니메이션을 **평론가 점수만으로** 고르는 큐레이션 사이트.
 관객 평점과 인기 순위는 수집하지 않는다. 비상업용.
 
-- 사이트: https://curation.kimseongmo.com
+- 사이트: https://curation.kimseongmo.com (Vercel 프로젝트 `hate-trash`)
 - 레포: GitHub `juyeon120/hate-trash` (공개). main 에 올리면 Vercel 이 자동으로 배포한다.
 
 ## 실행

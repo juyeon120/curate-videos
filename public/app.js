@@ -1,6 +1,7 @@
 'use strict';
 // 데이터는 public/data/catalog.json 한 파일에 전부 들어 있고, 화면은 스크롤하는 만큼 이어서 그린다.
 const IMG = 'https://image.tmdb.org/t/p/';
+const BACKDROP = IMG + (Math.min(screen.width, screen.height) <= 600 ? 'w780' : 'w1280'); // 휴대폰은 작은 배경 그림으로
 const WATCH = {
   nfx: (t) => `https://www.netflix.com/search?q=${encodeURIComponent(t)}`,
   dsp: (t) => `https://www.disneyplus.com/ko-kr/search?q=${encodeURIComponent(t)}`,
@@ -30,6 +31,7 @@ let provSel = new Set(store.get('curation.prov', []));
 let myList = new Set(store.get('curation.my', []));
 let pageKey = null;
 let io = null;
+let modalPushed = false; // 상세 창을 이 화면에서 눌러 열었는지. 그러면 닫을 때 뒤로 가기로 닫는다
 
 // ── 주소 ─────────────────────────────────
 function route() {
@@ -234,7 +236,7 @@ function hero(pool) {
   const x = cands[day % cands.length];
   const sec = document.createElement('section');
   sec.className = 'hero';
-  sec.innerHTML = `<div class="hero-bg" style="background-image:url('${IMG}w1280${x.backdrop}')"></div>
+  sec.innerHTML = `<div class="hero-bg" style="background-image:url('${BACKDROP}${x.backdrop}')"></div>
     <div class="hero-info">
       <div class="hero-kicker">${esc(metaLine(x))}</div>
       <h1>${esc(x.title)}</h1>
@@ -251,7 +253,11 @@ function renderPage() {
   const app = $('#app');
   app.textContent = '';
   io?.disconnect();
-  for (const a of document.querySelectorAll('#nav a')) a.classList.toggle('on', a.dataset.path === path);
+  for (const a of document.querySelectorAll('#nav a')) {
+    const on = a.dataset.path === path;
+    a.classList.toggle('on', on);
+    if (on) a.parentNode.scrollLeft = a.offsetLeft - a.parentNode.clientWidth / 2;
+  }
   const items = visible();
   const rows = document.createElement('div');
   rows.className = 'rows';
@@ -313,7 +319,7 @@ function renderModal() {
   if (c.mc != null) lines.push(`<div class="line"><dt>메타크리틱</dt><dd>${Math.round(c.mc)} / 100</dd></div>`);
   if (c.rt != null || c.rtAvg != null) {
     const parts = [c.rt != null ? `평론가 긍정 ${Math.round(c.rt)}%` : '', c.rtAvg != null ? `평균 ${c.rtAvg} / 10` : ''].filter(Boolean);
-    lines.push(`<div class="line"><dt>로튼토마토</dt><dd>${parts.join(' · ')}</dd></div>`);
+    lines.push(`<div class="line"><dt>로튼토마토</dt><dd>${parts.map((s) => `<span>${s}</span>`).join(' · ')}</dd></div>`);
   }
   const genres = x.g.map((g) => DATA.genres[g]).filter(Boolean).join(', ');
   const watch = x.p
@@ -326,7 +332,7 @@ function renderModal() {
   const tmdbUrl = `https://www.themoviedb.org/${x.t}/${x.tmdb}`;
   const inMy = myList.has(x.id);
   $('#modal-body').innerHTML = `
-    <div class="m-art" ${x.backdrop ? `style="background-image:url('${IMG}w1280${x.backdrop}')"` : ''}><h2 id="modal-title">${esc(x.title)}</h2></div>
+    <div class="m-art" ${x.backdrop ? `style="background-image:url('${BACKDROP}${x.backdrop}')"` : ''}><h2 id="modal-title">${esc(x.title)}</h2></div>
     <div class="m-main">
       <p class="m-meta">${esc([x.orig && x.orig !== x.title ? x.orig : '', metaLine(x), genres].filter(Boolean).join(' · '))}</p>
       <div class="btns">
@@ -358,6 +364,7 @@ function renderModal() {
 }
 
 function closeModal() {
+  if (modalPushed) return history.back(); // 새 기록을 쌓으면 휴대폰의 뒤로 가기가 닫은 창을 다시 연다
   const r = route();
   r.q.delete('t');
   location.hash = href(r.path, r.q);
@@ -368,6 +375,8 @@ function onRoute() {
   const q = new URLSearchParams(r.q);
   q.delete('t');
   const key = r.path + '?' + q + '|' + [...provSel].sort();
+  if (!r.q.get('t')) modalPushed = false;
+  else if ($('#modal').hidden) modalPushed = key === pageKey;
   if (key !== pageKey) {
     pageKey = key;
     renderPage();
@@ -413,12 +422,27 @@ async function start() {
     clearTimeout(timer);
     timer = setTimeout(() => {
       const v = search.value.trim();
-      location.hash = v ? href('/search', { q: v }) : '#/';
+      const to = v ? href('/search', { q: v }) : '#/';
+      // 글자를 칠 때마다 방문 기록이 쌓이지 않게, 검색 중에는 주소만 바꾼다
+      if (route().path === '/search') location.replace(to);
+      else location.hash = to;
     }, 220);
   });
   $('#modal').addEventListener('click', (e) => e.target.closest('[data-close]') && closeModal());
   addEventListener('keydown', (e) => e.key === 'Escape' && !$('#modal').hidden && closeModal());
-  addEventListener('scroll', () => $('#top').classList.toggle('solid', scrollY > 40), { passive: true });
+  search.addEventListener('keydown', (e) => e.key === 'Enter' && search.blur()); // 휴대폰 자판을 내린다
+  const top = $('#top');
+  let lastY = scrollY;
+  addEventListener('scroll', () => {
+    const y = scrollY;
+    top.classList.toggle('solid', y > 40);
+    // 좁은 화면에서 내리면 접고 올리면 편다 (모양은 style.css 의 .tuck)
+    if (y < 120 || document.activeElement === search) top.classList.remove('tuck');
+    else if (Math.abs(y - lastY) > 6) top.classList.toggle('tuck', y > lastY);
+    else return;
+    lastY = y;
+  }, { passive: true });
+  top.addEventListener('focusin', () => top.classList.remove('tuck'));
   addEventListener('hashchange', onRoute);
   onRoute();
 }

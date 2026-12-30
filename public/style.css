@@ -208,6 +208,7 @@ footer .fine { font-size: 14px; }
   #providers { order: 2; width: 100%; }
   #nav { order: 3; width: 100%; overflow-x: auto; gap: 20px; scrollbar-width: none; }
   #nav::-webkit-scrollbar { display: none; }
+  @media (max-width: 440px) { #nav { gap: 11px; } #nav a { font-size: 14.5px; } }
   .chip { padding: 5px 13px; font-size: 14px; }
   .hero { min-height: 68vh; padding-top: 180px; padding-bottom: 60px; }
   .hero-bg::after { background: linear-gradient(0deg, var(--bg) 6%, rgba(14, 14, 17, .86) 40%, rgba(14, 14, 17, .45) 75%, rgba(14, 14, 17, .3)); }

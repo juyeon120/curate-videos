@@ -188,6 +188,44 @@ if (prev && same(prev.items, out.items) && same(prev.providers, out.providers) &
   await writeJson('public/data/catalog.json', out);
 }
 
+// TODAY?: 날마다 영화·드라마·애니·다큐를 한 편씩 고른다 (한국 날짜 기준).
+// 자정에 바로 바뀌도록 오늘과 내일 것을 미리 정해 두고, 한번 정한 날은 다시 고르지 않는다. 기록은 7일치만 남긴다.
+{
+  const picks = (await readJson('public/data/today.json', { days: {} })).days;
+  const kstDate = (offset = 0) => new Date(Date.now() + 9 * 3600e3 + offset * 864e5).toISOString().slice(0, 10);
+  const isDoc = (x) => x.g.includes(99);
+  const isAni = (x) => x.g.includes(16);
+  const cats = {
+    movie: (x) => x.type === 'movie' && !isDoc(x) && !isAni(x),
+    tv: (x) => x.type === 'tv' && !isDoc(x) && !isAni(x),
+    anime: (x) => isAni(x) && !isDoc(x),
+    doc: isDoc,
+  };
+  const idOf = (x) => (x.type === 'movie' ? 'm' : 't') + x.tmdb;
+  // 후보: 그 분류의 "무조건 봐야 할 작품"이 30편 이상이면 그 안에서, 아니면 점수 상위 40편에서
+  const poolOf = (k) => {
+    const list = curated.filter(cats[k]);
+    const must = list.filter((x) => x.must);
+    return (must.length >= 30 ? must : list.slice(0, 40)).map(idOf);
+  };
+  const alive = new Set(curated.map(idOf));
+  for (const d of Object.keys(picks)) if (d < kstDate(-6)) delete picks[d];
+  for (const d of [kstDate(0), kstDate(1)]) {
+    const day = (picks[d] ||= {});
+    for (const k of Object.keys(cats)) {
+      if (day[k] && alive.has(day[k])) continue;
+      const used = new Set(Object.values(picks).flatMap((v) => Object.values(v)));
+      const pool = poolOf(k);
+      const fresh = pool.filter((id) => !used.has(id)); // 남아 있는 기록과 겹치지 않게
+      const from = fresh.length ? fresh : pool;
+      if (from.length) day[k] = from[Math.floor(Math.random() * from.length)];
+    }
+  }
+  const days = Object.fromEntries(Object.keys(picks).sort().map((d) => [d, picks[d]]));
+  await writeJson('public/data/today.json', { days }, true);
+  log(`TODAY? ${kstDate(0)}: ${Object.values(days[kstDate(0)]).join(', ')}`);
+}
+
 for (const x of curated) {
   stats.byType[x.type] = (stats.byType[x.type] || 0) + 1;
   for (const p of x.p) stats.byProvider[p] = (stats.byProvider[p] || 0) + 1;

@@ -23,6 +23,7 @@ const store = {
 };
 
 let DATA = null;
+let TODAY = { days: {} };
 let BY_ID = new Map();
 let provSel = new Set(store.get('curation.prov', []));
 let myList = new Set(store.get('curation.my', []));
@@ -94,6 +95,33 @@ function card(x) {
     <div class="cap"><span class="t">${esc(x.title)}</span><span class="m">${esc(metaLine(x))}</span></div>`;
   a.setAttribute('aria-label', `${x.title}, 평론가 점수 ${Math.round(x.s)}`);
   return a;
+}
+
+// TODAY?: 날마다 영화·드라마·애니·다큐 한 편씩. 오늘부터 지난 6일까지, 최근 날짜가 위.
+const PICK_KINDS = [['movie', '영화'], ['tv', '드라마'], ['anime', '애니'], ['doc', '다큐']];
+function todaySections() {
+  const kst = new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Seoul' }).format(new Date()); // YYYY-MM-DD
+  const label = new Intl.DateTimeFormat('ko-KR', { timeZone: 'Asia/Seoul', month: 'long', day: 'numeric', weekday: 'short' });
+  const days = Object.keys(TODAY.days || {}).filter((d) => d <= kst).sort().reverse().slice(0, 7);
+  return days.map((d, i) => {
+    const sec = document.createElement('section');
+    sec.className = 'day' + (i === 0 ? ' now' : '');
+    const when = label.format(new Date(d + 'T12:00:00+09:00'));
+    sec.innerHTML = `<h2>${d === kst ? '오늘 · ' : ''}${esc(when)}</h2><div class="picks"></div>`;
+    const box = $('.picks', sec);
+    for (const [k, name] of PICK_KINDS) {
+      const x = BY_ID.get(TODAY.days[d][k]);
+      if (!x) continue;
+      const a = document.createElement('a');
+      a.className = 'pick';
+      a.href = titleHref(x.id);
+      const art = x.backdrop ? `style="background-image:url('${IMG}w780${x.backdrop}')"` : '';
+      a.innerHTML = `<div class="art" ${art}><span class="kind">${name}</span><span class="badge${x.s >= 85 ? ' top' : ''}">${Math.round(x.s)}</span></div>
+        <div class="body"><span class="t">${esc(x.title)}</span><span class="m">${esc(metaLine(x))}</span></div>`;
+      box.append(a);
+    }
+    return box.children.length ? sec : null;
+  }).filter(Boolean);
 }
 
 // 가로 줄: 끝에 가까워지면 다음 묶음을 이어 붙인다. 개수 제한 없음.
@@ -196,7 +224,11 @@ function renderPage() {
   const add = (el) => el && rows.append(el);
   const provName = (p) => DATA.providers[p]?.label || p;
 
-  if (path === '/search') {
+  if (path === '/today') {
+    rows.classList.add('plain');
+    for (const sec of todaySections()) rows.append(sec);
+    if (!rows.children.length) rows.innerHTML = '<p class="status">아직 오늘의 추천이 없습니다.</p>';
+  } else if (path === '/search') {
     const term = (q.get('q') || '').trim().toLowerCase();
     const hit = items.filter((x) => [x.title, x.orig, ...(x.dir || []), ...(x.cast || [])].some((s) => s && s.toLowerCase().includes(term)));
     rows.classList.add('plain');
@@ -335,6 +367,7 @@ async function start() {
     return;
   }
   BY_ID = new Map(DATA.items.map((x) => [x.id, x]));
+  TODAY = await fetch('data/today.json').then((r) => (r.ok ? r.json() : { days: {} })).catch(() => ({ days: {} }));
   provSel = new Set([...provSel].filter((p) => DATA.providers[p]));
   $('#updated').textContent = `데이터 갱신 ${DATA.generatedAt.slice(0, 10)} · ${DATA.items.length}편`;
   renderChips();

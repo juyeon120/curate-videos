@@ -127,6 +127,25 @@ img { display: block; max-width: 100%; }
 .card .cap .t { display: block; font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .card .cap .m { display: block; color: var(--dim); font-size: 14px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 
+/* ── TODAY? ────────────────────────────── */
+.day { margin: 0 0 46px; }
+.day h2 { margin: 0 var(--pad) 14px; font-size: clamp(20px, 2vw, 27px); font-weight: 800; letter-spacing: -.02em; color: var(--dim); }
+.day.now h2 { color: #fff; font-size: clamp(26px, 3vw, 40px); }
+.picks { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; padding: 0 var(--pad); }
+.pick { display: block; border-radius: 8px; overflow: hidden; background: var(--panel); transition: transform .18s; }
+.pick:hover, .pick:focus-visible { transform: translateY(-4px); }
+.pick .art { position: relative; aspect-ratio: 16 / 9; background: var(--panel-2) center 25% / cover no-repeat; }
+.pick .kind {
+  position: absolute; left: 10px; bottom: 10px; padding: 3px 12px; border-radius: 5px;
+  background: #fff; color: #111; font-size: 15.5px; font-weight: 800;
+}
+.pick .body { padding: 14px 16px 18px; }
+.pick .t { display: block; font-size: 20px; font-weight: 800; line-height: 1.35; }
+.pick .m { display: block; margin-top: 4px; color: var(--dim); font-size: 15px; }
+.day:not(.now) .pick .t { font-size: 17.5px; }
+@media (max-width: 1100px) { .picks { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 560px) { .picks { grid-template-columns: 1fr; } }
+
 /* ── 격자 ──────────────────────────────── */
 .grid-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin: 8px var(--pad) 14px; }
 .grid-head h2 { margin: 0; font-size: clamp(20px, 2vw, 27px); font-weight: 800; letter-spacing: -.02em; }

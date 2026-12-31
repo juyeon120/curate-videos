@@ -31,6 +31,7 @@ let provSel = new Set(store.get('curation.prov', []));
 let myList = new Set(store.get('curation.my', []));
 let pageKey = null;
 let io = null;
+let openRow = null; // 무조건 봐야 할 작품을 펼쳐 둔 화면. 서비스를 바꿔 다시 그려도 펼친 채로 둔다
 let modalPushed = false; // 상세 창을 이 화면에서 눌러 열었는지. 그러면 닫을 때 뒤로 가기로 닫는다
 
 // ── 주소 ─────────────────────────────────
@@ -161,18 +162,20 @@ function todaySections() {
 }
 
 // 가로 줄: 끝에 가까워지면 다음 묶음을 이어 붙인다. 개수 제한 없음.
-function makeRow(title, list) {
+// expandable 이면 제목이 버튼이 되어, 누르면 전체가 격자로 펼쳐진다.
+function makeRow(title, list, expandable = false) {
   if (list.length < 4) return null;
   const sec = document.createElement('section');
   sec.className = 'row';
-  sec.innerHTML = `<h2>${esc(title)}<small>${list.length}편</small></h2>
+  const head = `${esc(title)}<small>${list.length}편</small>`;
+  sec.innerHTML = `<h2>${expandable ? `<button class="expand" aria-expanded="false">${head}<i aria-hidden="true"></i></button>` : head}</h2>
     <button class="arrow l" aria-label="이전">‹</button><div class="track"></div><button class="arrow r" aria-label="다음">›</button>`;
   const track = $('.track', sec);
   let n = 0;
-  const more = () => {
+  const more = (count = 16) => {
     const frag = document.createDocumentFragment();
-    for (const x of list.slice(n, n + 16)) frag.append(card(x));
-    n = Math.min(n + 16, list.length);
+    for (const x of list.slice(n, n + count)) frag.append(card(x));
+    n = Math.min(n + count, list.length);
     track.append(frag);
   };
   const fill = () => {
@@ -186,6 +189,23 @@ function makeRow(title, list) {
   requestAnimationFrame(fill);
   $('.l', sec).onclick = () => track.scrollBy({ left: -track.clientWidth * 0.9, behavior: 'smooth' });
   $('.r', sec).onclick = () => track.scrollBy({ left: track.clientWidth * 0.9, behavior: 'smooth' });
+  if (expandable) {
+    const btn = $('.expand', sec);
+    const setOpen = (open) => {
+      openRow = open ? route().path : null;
+      if (open) more(list.length);
+      sec.classList.toggle('open', open);
+      btn.setAttribute('aria-expanded', open);
+      track.scrollLeft = 0;
+    };
+    btn.onclick = () => {
+      const open = !sec.classList.contains('open');
+      setOpen(open);
+      // 한참 내려간 자리에서 접으면 엉뚱한 곳에 남으므로 이 줄의 처음으로 돌아온다
+      if (!open && sec.getBoundingClientRect().top < 0) sec.scrollIntoView({ behavior: 'instant' });
+    };
+    if (openRow === route().path) setOpen(true);
+  }
   return sec;
 }
 
@@ -252,6 +272,7 @@ function renderPage() {
   const { path, q } = route();
   const app = $('#app');
   app.textContent = '';
+  if (openRow !== path) openRow = null;
   io?.disconnect();
   for (const a of document.querySelectorAll('#nav a')) {
     const on = a.dataset.path === path;
@@ -282,7 +303,7 @@ function renderPage() {
     const h = hero(list);
     if (h) app.append(h);
     else rows.classList.add('plain');
-    add(makeRow('무조건 봐야 할 작품', mustWatch(list)));
+    add(makeRow('무조건 봐야 할 작품', mustWatch(list), true));
     add(makeRow(`${cat.name} 평론가 점수 최상위`, list.slice(0, 60)));
     const counts = new Map();
     for (const x of list) for (const g of x.g) if (g !== DOC && g !== ANI) counts.set(g, (counts.get(g) || 0) + 1);
@@ -292,7 +313,7 @@ function renderPage() {
     const h = hero(items);
     if (h) app.append(h);
     else rows.classList.add('plain');
-    add(makeRow('무조건 봐야 할 작품', mustWatch(items)));
+    add(makeRow('무조건 봐야 할 작품', mustWatch(items), true));
     add(makeRow('평론가 점수 최상위', items.slice(0, 80)));
     for (const p of Object.keys(DATA.providers)) add(makeRow(provName(p), items.filter((x) => x.p.includes(p))));
     add(makeRow('드라마', items.filter(CATS['/tv'].test)));

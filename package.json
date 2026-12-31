@@ -1,8 +1,8 @@
 {
-  "name": "hate-trash",
+  "name": "trashcut-curation",
   "private": true,
   "type": "module",
-  "repository": "juyeon120/hate-trash",
+  "repository": "juyeon120/trashcut-curation",
   "scripts": {
     "data": "node scripts/build-data.mjs",
     "anime": "node scripts/build-anime.mjs",

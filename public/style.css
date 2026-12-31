@@ -10,6 +10,7 @@
   --pad: max(clamp(16px, 4vw, 56px), env(safe-area-inset-left), env(safe-area-inset-right));
   --card-w: clamp(132px, 16.5vw, 228px);
   --radius: 6px;
+  --top-h: 70px;
 }
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; text-size-adjust: 100%; -webkit-tap-highlight-color: transparent; }
@@ -116,6 +117,18 @@ img { display: block; max-width: 100%; }
 .arrow:hover { background: rgba(14, 14, 17, .86); }
 @media (hover: none) { .arrow { display: none; } }
 
+/* 제목을 누르면 펼쳐지는 줄. 펼친 동안 제목이 상단 아래에 붙어 있어 어디서든 접을 수 있다 */
+.row { scroll-margin-top: var(--top-h); }
+.row h2:has(.expand) { margin: 0; padding: 0 var(--pad) 4px; }
+.expand { display: flex; align-items: center; min-height: 44px; padding: 0; border: 0; background: none; font-size: inherit; font-weight: inherit; letter-spacing: inherit; text-align: left; }
+.expand i { flex: none; display: grid; place-items: center; width: 28px; height: 28px; margin-left: 10px; border: 1.5px solid #6a6a7c; border-radius: 50%; }
+.expand i::before { content: ""; width: 8px; height: 8px; margin-top: -4px; border: solid #fff; border-width: 0 2.5px 2.5px 0; transform: rotate(45deg); }
+.expand:hover i { border-color: #fff; }
+.row.open .expand i::before { margin-top: 4px; transform: rotate(-135deg); }
+.row.open h2 { position: sticky; top: var(--top-h); z-index: 6; background: var(--bg); box-shadow: 0 -6px 0 var(--bg); transition: top .22s; }
+.row.open .arrow { display: none; }
+.row.open .track { display: grid; grid-template-columns: repeat(auto-fill, minmax(var(--card-w), 1fr)); gap: 28px 12px; overflow: visible; }
+
 /* ── 카드 ──────────────────────────────── */
 .card { position: relative; flex: 0 0 var(--card-w); min-width: 0; scroll-snap-align: start; border-radius: var(--radius); transition: transform .18s; }
 .card:hover, .card:focus-visible { transform: scale(1.06); z-index: 4; }
@@ -216,6 +229,9 @@ footer .fine { font-size: 14px; }
     padding-top: calc(8px + env(safe-area-inset-top)); transition: transform .22s;
   }
   #top.tuck { transform: translateY(calc(var(--nav-h) + env(safe-area-inset-top) - 100%)); }
+  .row { scroll-margin-top: calc(var(--top-h) + env(safe-area-inset-top)); }
+  .row.open h2 { top: calc(var(--top-h) + env(safe-area-inset-top)); }
+  #top.tuck ~ main .row.open h2 { top: calc(var(--nav-h) + env(safe-area-inset-top)); }
   .tools { display: contents; }
   #providers { order: 1; margin-left: auto; }
   #search { order: 2; }
@@ -258,7 +274,7 @@ footer .fine { font-size: 14px; }
   #nav { gap: 0; justify-content: space-between; margin: 0 -4px; width: calc(100% + 8px); }
   #nav a { padding: 0 4px; font-size: 14.5px; }
   .chip { flex: 1; font-size: 14px; }
-  .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px 12px; }
+  .grid, .row.open .track { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px 12px; }
   .btns .btn.small, .watch .btn { flex: 1 1 auto; justify-content: center; }
   /* 지난 큐레이션은 그림을 왼쪽에 둔 얇은 줄로 */
   .picks { grid-template-columns: 1fr; gap: 12px; }

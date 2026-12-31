@@ -2,11 +2,6 @@
 // 데이터는 public/data/catalog.json 한 파일에 전부 들어 있고, 화면은 스크롤하는 만큼 이어서 그린다.
 const IMG = 'https://image.tmdb.org/t/p/';
 const BACKDROP = IMG + (Math.min(screen.width, screen.height) <= 600 ? 'w780' : 'w1280'); // 휴대폰은 작은 배경 그림으로
-const WATCH = {
-  nfx: (t) => `https://www.netflix.com/search?q=${encodeURIComponent(t)}`,
-  dsp: (t) => `https://www.disneyplus.com/ko-kr/search?q=${encodeURIComponent(t)}`,
-  tvg: (t) => `https://www.tving.com/search?keyword=${encodeURIComponent(t)}`,
-};
 const DOC = 99;
 const ANI = 16;
 const CATS = {
@@ -257,6 +252,7 @@ function hero(pool) {
   const sec = document.createElement('section');
   sec.className = 'hero';
   sec.innerHTML = `<div class="hero-bg" style="background-image:url('${BACKDROP}${x.backdrop}')"></div>
+    <p class="motto" lang="en">We become what we behold.</p>
     <div class="hero-info">
       <div class="hero-kicker">${esc(metaLine(x))}</div>
       <h1>${esc(x.title)}</h1>
@@ -343,14 +339,6 @@ function renderModal() {
     lines.push(`<div class="line"><dt>로튼토마토</dt><dd>${parts.map((s) => `<span>${s}</span>`).join(' · ')}</dd></div>`);
   }
   const genres = x.g.map((g) => DATA.genres[g]).filter(Boolean).join(', ');
-  const watch = x.p
-    .map((p) => {
-      const pr = DATA.providers[p];
-      const logo = pr?.logo ? `<img src="${IMG}w92${pr.logo}" alt="">` : '';
-      return `<a class="btn small" href="${WATCH[p]?.(x.title) || '#'}" target="_blank" rel="noopener">${logo}${esc(pr?.label || p)}에서 찾기</a>`;
-    })
-    .join('');
-  const tmdbUrl = `https://www.themoviedb.org/${x.t}/${x.tmdb}`;
   const inMy = myList.has(x.id);
   $('#modal-body').innerHTML = `
     <div class="m-art" ${x.backdrop ? `style="background-image:url('${BACKDROP}${x.backdrop}')"` : ''}><h2 id="modal-title">${esc(x.title)}</h2></div>
@@ -367,8 +355,7 @@ function renderModal() {
       ${x.ov ? `<div class="m-ov">${paragraphs(x.ov)}</div>` : ''}
       ${x.dir?.length ? `<p class="m-people"><b>${x.t === 'tv' ? '크리에이터' : '감독'}</b> ${esc(x.dir.join(', '))}</p>` : ''}
       ${x.cast?.length ? `<p class="m-people"><b>출연</b> ${esc(x.cast.join(', '))}</p>` : ''}
-      <div class="watch">${watch}</div>
-      <p class="fineprint">시청 가능 정보는 JustWatch 제공이며 실제와 다를 수 있습니다. <a href="${tmdbUrl}/watch?locale=KR" target="_blank" rel="noopener">TMDB에서 바로가기 링크 보기</a></p>
+      <p class="fineprint">시청 가능 정보는 JustWatch 제공이며 실제와 다를 수 있습니다.</p>
     </div>`;
   $('#my-btn').onclick = () => {
     myList.has(x.id) ? myList.delete(x.id) : myList.add(x.id);

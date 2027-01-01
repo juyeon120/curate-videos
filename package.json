@@ -1,8 +1,8 @@
 {
-  "name": "trashcut-curation",
+  "name": "curate-videos",
   "private": true,
   "type": "module",
-  "repository": "juyeon120/trashcut-curation",
+  "repository": "juyeon120/curate-videos",
   "scripts": {
     "data": "node scripts/build-data.mjs",
     "anime": "node scripts/build-anime.mjs",

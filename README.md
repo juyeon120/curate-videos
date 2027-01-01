@@ -150,7 +150,7 @@ flowchart LR
 그 커밋을 Vercel 이 받아 다시 배포한다.
 
 - TODAY: 수집할 때마다 오늘과 내일(한국 날짜)의 영화·드라마·애니·다큐 한 편씩을 정해 `public/data/today.json` 에 적는다. 한번 정한 날은 그 작품이 그 분류에 남아 있는 한 바꾸지 않고, 지난 7일치와 내일 것만 남긴다.
-- 직접 돌리기: `gh workflow run refresh.yml -R juyeon120/trashcut-curation`
+- 직접 돌리기: `gh workflow run refresh.yml -R juyeon120/curate-videos`
 - 작품 수가 지난 결과보다 15% 넘게 줄면 저장하지 않고 실패한다 (수집 오류로 무더기로 빠지는 것을 막는다). 기준을 바꿔서 줄어든 것이면 `npm run data -- --force`.
 - 평론가 점수 조회 결과는 Actions 캐시로 이어 쓰고, 캐시가 없으면 `data/seed/` 의 사본에서 시작한다.
 - 애니메이션 평론 자료는 자동 갱신에서 다시 만들지 않고, 레포에 있는 `data/anime-critics.json` 을 읽기만 한다.

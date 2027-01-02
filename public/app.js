@@ -252,7 +252,7 @@ function hero(pool) {
   const sec = document.createElement('section');
   sec.className = 'hero';
   sec.innerHTML = `<div class="hero-bg" style="background-image:url('${BACKDROP}${x.backdrop}')"></div>
-    <p class="motto" lang="en">We become what we behold.</p>
+    <p class="motto" lang="en">We become what we behold</p>
     <div class="hero-info">
       <div class="hero-kicker">${esc(metaLine(x))}</div>
       <h1>${esc(x.title)}</h1>
